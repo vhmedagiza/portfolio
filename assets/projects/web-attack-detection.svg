@@ -1,0 +1,41 @@
+<svg width="1200" height="675" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070d19"/><stop offset=".54" stop-color="#0b1d31"/><stop offset="1" stop-color="#080b18"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#132a45"/><stop offset="1" stop-color="#0c1428"/></linearGradient>
+    <linearGradient id="danger" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb252"/><stop offset=".42" stop-color="#ff5d57"/><stop offset="1" stop-color="#c42758"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8dbcef" stroke-opacity=".055"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow"><feDropShadow dx="0" dy="17" stdDeviation="19" flood-color="#000" flood-opacity=".48"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1390" cy="120" r="260" fill="#1268a3" opacity=".16" filter="url(#glow)"/><circle cx="1075" cy="760" r="290" fill="#ed244f" opacity=".10" filter="url(#glow)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="100" y="132" fill="#83cbff" font-size="21" font-weight="700" letter-spacing="4">AI-POWERED CYBERSECURITY</text>
+    <text x="100" y="208" fill="#f7f9ff" font-size="67" font-weight="800">Web Attack Detection</text>
+    <text x="100" y="272" fill="#f7f9ff" font-size="67" font-weight="800">Engine</text>
+    <text x="102" y="328" fill="#a8b5cc" font-size="23">Classifying malicious web requests before they reach the application.</text>
+    <g transform="translate(100 350)"><rect width="390" height="42" rx="21" fill="#18354e" stroke="#4ca9e9"/><circle cx="25" cy="21" r="8" fill="#5bd6ff" filter="url(#glow)"/><text x="45" y="27" fill="#dbefff" font-size="16" font-weight="700">TOP MODEL · RANDOM FOREST 97.4%</text></g>
+    <g transform="translate(100 415)">
+      <rect width="174" height="78" rx="15" fill="#101e34" stroke="#2a4b71"/><text x="20" y="28" fill="#95a6c4" font-size="14" font-weight="700">REQUESTS</text><text x="20" y="58" fill="#f7f9ff" font-size="29" font-weight="700">61,000</text>
+      <rect x="192" width="174" height="78" rx="15" fill="#101e34" stroke="#2a4b71"/><text x="212" y="28" fill="#95a6c4" font-size="14" font-weight="700">ATTACK RATE</text><text x="212" y="58" fill="#ff8866" font-size="29" font-weight="700">41%</text>
+      <rect x="384" width="174" height="78" rx="15" fill="#101e34" stroke="#2a4b71"/><text x="404" y="28" fill="#95a6c4" font-size="14" font-weight="700">MODELS TESTED</text><text x="404" y="58" fill="#f7f9ff" font-size="29" font-weight="700">8</text>
+    </g>
+  </g>
+  <g transform="translate(850 120)" filter="url(#shadow)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="650" height="625" rx="28" fill="url(#panel)" stroke="#315b82" stroke-width="1.5"/>
+    <text x="38" y="54" fill="#f2f7ff" font-size="24" font-weight="700">THREAT DETECTION CONSOLE</text><circle cx="594" cy="46" r="7" fill="#ef4f5d" filter="url(#glow)"/><text x="526" y="52" fill="#9eb9cc" font-size="13">ALERT</text><path d="M36 83H614" stroke="#385979"/>
+    <text x="38" y="120" fill="#a8b9ce" font-size="15" font-weight="700">INBOUND REQUEST · /product?id=184</text><text x="38" y="174" fill="#fff5f2" font-size="53" font-weight="800">98.7%</text><text x="226" y="167" fill="#ff765d" font-size="18" font-weight="700">MALICIOUS</text><rect x="38" y="203" width="574" height="10" rx="5" fill="#293c57"/><rect x="38" y="203" width="566" height="10" rx="5" fill="url(#danger)" filter="url(#glow)"/>
+    <g transform="translate(38 255)">
+      <text fill="#c1d2eb" font-size="16" font-weight="700">THREAT SIGNALS</text>
+      <g transform="translate(0 32)"><rect width="265" height="105" rx="15" fill="#0f1c31" stroke="#315275"/><text x="19" y="29" fill="#aabbd0" font-size="14">PAYLOAD SIZE</text><text x="19" y="76" fill="#ffc16d" font-size="38" font-weight="700">2.4 KB</text></g>
+      <g transform="translate(288 32)"><rect width="265" height="105" rx="15" fill="#0f1c31" stroke="#315275"/><text x="19" y="29" fill="#aabbd0" font-size="14">SPECIAL TOKENS</text><text x="19" y="76" fill="#ff7e63" font-size="38" font-weight="700">18</text></g>
+      <g transform="translate(0 160)"><rect width="553" height="152" rx="17" fill="#261c31" stroke="#784361"/><text x="22" y="33" fill="#ff9c85" font-size="14" font-weight="700">DETECTED ATTACK TYPE</text><text x="22" y="76" fill="#f4f7ff" font-size="25" font-weight="700">SQL Injection</text><text x="22" y="110" fill="#c4ccda" font-size="17">Block request · flag source IP</text><path d="M514 56l28 49h-56z" fill="#ff705e" opacity=".9"/><path d="M514 70v16m0 10v1" stroke="#fff2e8" stroke-width="5" stroke-linecap="round"/></g>
+    </g>
+  </g>
+  <g transform="translate(100 575)" font-family="Arial, Helvetica, sans-serif" filter="url(#shadow)">
+    <text x="0" y="0" fill="#b5c5df" font-size="16" font-weight="700" letter-spacing="2">FROM REQUEST TO RESPONSE</text><path d="M36 55H508" stroke="#355d83" stroke-width="3"/>
+    <circle cx="36" cy="55" r="22" fill="#172d4a" stroke="#6bbfff" stroke-width="3"/><circle cx="272" cy="55" r="22" fill="#172d4a" stroke="#6bbfff" stroke-width="3"/><circle cx="508" cy="55" r="22" fill="#3c2030" stroke="#ff735d" stroke-width="3"/>
+    <text x="0" y="105" fill="#eef5ff" font-size="18" font-weight="700">Request</text><text x="213" y="105" fill="#eef5ff" font-size="18" font-weight="700">AI Scoring</text><text x="471" y="105" fill="#eef5ff" font-size="18" font-weight="700">Block</text><text x="0" y="135" fill="#8ea1bd" font-size="15">HTTP signals</text><text x="212" y="135" fill="#8ea1bd" font-size="15">Classify · Explain</text><text x="449" y="135" fill="#8ea1bd" font-size="15">Stop the threat</text>
+  </g>
+  <text x="100" y="836" fill="#6e84a8" font-family="Arial" font-size="15">MACHINE LEARNING  ·  ANOMALY DETECTION  ·  CYBERSECURITY</text>
+</svg>
