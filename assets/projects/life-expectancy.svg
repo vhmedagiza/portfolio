@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 162" fill="none" role="img" aria-labelledby="title desc">
+ <title id="title">Life expectancy by region</title><desc id="desc">Average life expectancy around 2005 was 76.7 years in North America and 50.5 years in Sub-Saharan Africa.</desc>
+ <rect width="300" height="162" rx="8" fill="#211e23"/>
+ <g font-family="Helvetica Neue,Arial,sans-serif">
+  <text x="15" y="28" font-size="20" font-weight="700" fill="#fff">Life expectancy</text>
+  <text x="285" y="27" text-anchor="end" font-size="14" fill="#d2cacf">years</text>
+  <g fill="#f0ebed" font-size="17"><text x="15" y="64">North America</text><text x="15" y="121">Sub-Saharan Africa</text></g>
+  <g fill="#fff" font-size="21" font-weight="700" text-anchor="end"><text x="285" y="64">76.7</text><text x="285" y="121">50.5</text></g>
+ </g>
+ <g fill="#413b42"><rect x="15" y="76" width="270" height="10" rx="4"/><rect x="15" y="133" width="270" height="10" rx="4"/></g>
+ <rect x="15" y="76" width="258.86" height="10" rx="4" fill="#ff626b"/>
+ <rect x="15" y="133" width="170.44" height="10" rx="4" fill="#c8c7ce"/>
+</svg>

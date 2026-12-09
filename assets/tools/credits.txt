@@ -1,0 +1,2 @@
+Python, Java, Linux, NumPy, scikit-learn, Streamlit and GitHub artwork from Devicon 2.16.0 (https://github.com/devicons/devicon). License included in LICENSE.txt. Power BI and Microsoft Excel paths from Simple Icons 11.15.0 (https://simpleicons.org), CC0. Product marks belong to their respective owners. SQL uses a generic database symbol.
+ChatGPT uses the OpenAI knot from Simple Icons 13.10.0 (CC0). Claude mark from Lobe Icons (https://github.com/lobehub/lobe-icons), see LICENSE-lobe.txt.

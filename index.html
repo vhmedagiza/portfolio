@@ -1,142 +1,95 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ahmed Agiza — AI enthusiast and IoT builder.">
-  <title>Ahmed Agiza — AI Enthusiast | IoT</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@200;300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <canvas id="neural-canvas" aria-hidden="true"></canvas>
-  <div class="space-icons" aria-hidden="true">
-    <img class="space-icon icon-python-one" src="https://cdn.simpleicons.org/python/3B82F6" alt="">
-    <img class="space-icon icon-cpp-one" src="https://cdn.simpleicons.org/cplusplus/3B82F6" alt="">
-    <img class="space-icon icon-kali-one" src="https://cdn.simpleicons.org/kalilinux/22C55E" alt="">
-    <img class="space-icon icon-python-two" src="https://cdn.simpleicons.org/python/22C55E" alt="">
-    <img class="space-icon icon-cpp-two" src="https://cdn.simpleicons.org/cplusplus/22C55E" alt="">
-    <img class="space-icon icon-kali-two" src="https://cdn.simpleicons.org/kalilinux/3B82F6" alt="">
-    <img class="space-icon icon-claude-one" src="https://cdn.simpleicons.org/claude/3B82F6" alt="">
-    <img class="space-icon icon-openai-one" src="https://cdn.simpleicons.org/openai/22C55E" alt="">
-    <img class="space-icon icon-tensorflow-one" src="https://cdn.simpleicons.org/tensorflow/22C55E" alt="">
-    <img class="space-icon icon-pytorch-one" src="https://cdn.simpleicons.org/pytorch/3B82F6" alt="">
-  </div>
-
-  <header class="site-header">
-    <a class="logo" href="#hero" aria-label="Ahmed Agiza — home">A<span>/</span></a>
-    <nav aria-label="Primary navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#content">Content</a><a href="#contact">Contact</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090a">
+<title>Ahmed Agiza — Machine Learning &amp; Data Analysis</title>
+<meta name="description" content="Machine learning projects and hands-on data experiments by Ahmed Agiza, based in Giza, Egypt."><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="identity.css?v=case-note-1"></head>
+<body class="home"><canvas class="data-backdrop" aria-hidden="true"></canvas><div class="margin-tools" aria-hidden="true"><div class="orbit-slot slot-0"><span class="orbit-mark" style="--delay:-0s"><img src="assets/tools/python.svg" width="38" height="38" alt=""><span>Python</span></span><span class="orbit-mark" style="--delay:-30s"><img src="assets/tools/claude.svg" width="38" height="38" alt=""><span>Claude</span></span><span class="orbit-mark" style="--delay:-20s"><img src="assets/tools/scikitlearn.svg" width="38" height="38" alt=""><span>scikit-learn</span></span><span class="orbit-mark" style="--delay:-10s"><img src="assets/tools/linux.svg" width="38" height="38" alt=""><span>Linux</span></span></div><div class="orbit-slot slot-1"><span class="orbit-mark" style="--delay:-3s"><img src="assets/tools/chatgpt.svg" width="38" height="38" alt=""><span>ChatGPT</span></span><span class="orbit-mark" style="--delay:-33s"><img src="assets/tools/powerbi.svg" width="38" height="38" alt=""><span>Power BI</span></span><span class="orbit-mark" style="--delay:-23s"><img src="assets/tools/streamlit.svg" width="38" height="38" alt=""><span>Streamlit</span></span><span class="orbit-mark" style="--delay:-13s"><img src="assets/tools/github.svg" width="38" height="38" alt=""><span>GitHub</span></span></div><div class="orbit-slot slot-2"><span class="orbit-mark" style="--delay:-6s"><img src="assets/tools/java.svg" width="38" height="38" alt=""><span>Java</span></span><span class="orbit-mark" style="--delay:-36s"><img src="assets/tools/numpy.svg" width="38" height="38" alt=""><span>NumPy</span></span><span class="orbit-mark" style="--delay:-26s"><img src="assets/tools/sql.svg" width="38" height="38" alt=""><span>SQL</span></span><span class="orbit-mark" style="--delay:-16s"><img src="assets/tools/microsoftexcel.svg" width="38" height="38" alt=""><span>Excel</span></span></div></div><div class="side-track" aria-hidden="true"><i></i></div><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap nav-shell">
+    <a class="signature" href="#intro" aria-label="Ahmed Agiza, introduction">
+      <img src="assets/mark.svg" alt="" width="43" height="43">
+      <span>Ahmed <b>Agiza</b></span>
+    </a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="portfolio-nav"><span>Menu</span><i aria-hidden="true"></i></button>
+    <nav id="portfolio-nav" aria-label="Main navigation">
+      <a href="#intro"><span class="nav-word"><span>Intro</span><span aria-hidden="true">Intro</span></span></a>
+      <a href="#work"><span class="nav-word"><span>Projects</span><span aria-hidden="true">Projects</span></span></a>
+      <a href="#lab"><span class="nav-word"><span>Playground</span><span aria-hidden="true">Playground</span></span></a>
+      <a href="#about"><span class="nav-word"><span>About</span><span aria-hidden="true">About</span></span></a>
+      <a href="#education"><span class="nav-word"><span>Education</span><span aria-hidden="true">Education</span></span></a>
     </nav>
-    <a class="button" href="#contact">Let's Talk <span>→</span></a>
-  </header>
+    <a class="nav-contact" href="#contact"><svg viewBox="0 0 20 16" aria-hidden="true"><rect x="1" y="1" width="18" height="14" rx="3"/><path d="m2 3 8 6 8-6"/></svg>Contact</a>
+    <i class="chapter-line" aria-hidden="true"></i>
+  </div>
+</header>
+<script defer src="navigation.js?v=toolkit-1"></script>
 
-  <main>
-    <section id="hero" class="hero active-section" data-formation="hero">
-      <div class="section-inner hero-inner reveal-group">
-        <p class="eyebrow">AI ENTHUSIAST | IOT</p>
-        <h1>Ahmed <span>Agiza</span></h1>
-        <p class="hero-copy">Turning data into intelligent systems, and ideas into real-world projects.</p>
-        <div class="hero-actions">
-          <a class="button" href="#projects">View Projects <span>→</span></a>
-          <a class="text-link" href="#contact">Contact Me <span>↗</span></a>
-        </div>
-      </div>
-      <div class="hero-photo"><img src="assets/hero-photo.jpg" alt="Ahmed Agiza"></div>
-      <p class="scroll-note">SCROLL TO EXPLORE <span>↓</span></p>
-    </section>
+<main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> AI &amp; data analysis · Giza, Egypt</p>
+<h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I’m a computer science student. Give me a table of sensor readings and I’ll start looking for the first sign that a machine is about to fail.</p><p class="hero-note">I use Python and SQL to test ideas like that. For my latest Power BI report, I followed a different question. How closely does income track life expectancy?</p>
+<div class="actions"><a class="button" id="try-digit" href="#reader">Draw a digit</a><a class="textbtn" href="#work">Browse projects</a></div></div>
+<section class="reader" id="reader" aria-labelledby="reader-title"><div class="reader-top"><p class="eyebrow">Computer vision</p><h2 id="reader-title">Can I read your digit?</h2><p id="pad-help">Draw any digit from 0 to 9 and watch my model guess.</p></div>
+<div class="reader-grid"><div class="pad-frame"><canvas id="ink-pad" tabindex="-1" aria-describedby="pad-help" width="480" height="480" aria-label="Draw one digit from zero to nine. Alternatively use the Try a sample button.">Draw a digit or select Try a sample.</canvas><span class="ink-invite" aria-hidden="true"><i></i>Draw here</span></div>
+<div class="readout"><p class="label">Prediction</p><output id="digit-answer" aria-live="polite">–</output><div class="rankings" id="rankings" aria-label="Highest model scores"></div></div></div>
+<div class="reader-foot"><p id="input-kind">Sample digit</p><div><button type="button" id="next-sample">Try a sample</button><button type="button" id="clear-pad">Clear</button></div></div>
+<details class="model-details"><summary>How it reads your drawing</summary><p>Your strokes are resized to an 8 × 8 input. A neural network trained on handwritten digits scores ten possible answers. The bars show its top three scores. All computation runs in your browser.</p></details><noscript>Enable JavaScript to draw and classify a digit.</noscript></section></section>
 
-    <section id="about" class="content-section" data-formation="about">
-      <div class="section-inner narrow about-center reveal-group">
-        <p class="section-label">02 / 07 <i>—</i> ABOUT ME</p>
-        <h2>About <em>Me</em></h2>
-        <p class="body-copy">I'm a second-year Artificial Intelligence student at Menoufia National University, Faculty of Computers and Artificial Intelligence. I spend my time turning data into working systems — training models, building pipelines, and shipping real projects instead of just studying theory. Outside the classroom, I create tech content to help other students learn faster, and I'm constantly exploring where AI meets IoT — the point where intelligence starts interacting with the physical world.</p>
-        <p class="education"><span>🎓</span> <b>EDUCATION</b> — Menoufia National University, Faculty of Computers and Artificial Intelligence</p>
-      </div>
-    </section>
-
-    <section id="skills" class="content-section" data-formation="skills">
-      <div class="section-inner reveal-group">
-        <p class="section-label">03 / 07 <i>—</i> SKILLS</p>
-        <div class="section-heading">
-          <h2>Skills</h2><p>Tools and technologies I work with.</p>
-        </div>
-        <div class="skills-grid">
-          <div class="skill skill-blue"><img class="skill-icon" src="https://cdn.simpleicons.org/python/3B82F6" alt=""> Python</div><div class="skill"><img class="skill-icon" src="https://cdn.simpleicons.org/mysql/3B82F6" alt=""> SQL</div><div class="skill skill-green"><img class="skill-icon" src="https://cdn.simpleicons.org/pandas/22C55E" alt=""> Data Analysis</div><div class="skill"><img class="skill-icon" src="https://cdn.simpleicons.org/powerbi/3B82F6" alt=""> Power BI</div>
-          <div class="skill"><img class="skill-icon" src="https://cdn.simpleicons.org/scikitlearn/3B82F6" alt=""> Machine Learning</div><div class="skill skill-blue"><img class="skill-icon" src="https://cdn.simpleicons.org/github/3B82F6" alt=""> Git &amp; GitHub</div><div class="skill"><img class="skill-icon" src="https://cdn.simpleicons.org/jupyter/3B82F6" alt=""> Jupyter</div><div class="skill skill-green"><img class="skill-icon" src="https://cdn.simpleicons.org/raspberrypi/22C55E" alt=""> IoT</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="content-section" data-formation="projects">
-      <div class="section-inner reveal-group">
-        <p class="section-label">04 / 07 <i>—</i> SELECTED PROJECTS</p>
-        <div class="section-heading project-heading"><h2>Selected <em>Projects</em></h2><p>Real problems. Data-driven solutions.</p></div>
-        <div class="project-carousel" aria-live="polite">
-          <article class="project active" data-project="0">
-            <div class="project-number">01</div>
-            <div class="project-art"><img src="assets/projects/predictive-maintenance.svg" alt="Industrial Machine Failure Prediction dashboard mockup"></div>
-            <div class="project-info"><h3>Industrial Machine Failure Prediction <small>(Predictive Maintenance Dashboard)</small></h3><p>An interactive dashboard that predicts machine failures and enables proactive maintenance using real industrial sensor data (AI4I 2020 dataset). Built as a 4-person team project covering the full pipeline — preprocessing, feature engineering, model training, explainability, and actionable recommendations.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>Machine Learning</span><span>Data Analysis</span></div></div>
-          </article>
-          <article class="project" data-project="1" hidden>
-            <div class="project-number">02</div>
-            <div class="project-art"><img src="assets/projects/web-attack-detection.svg" alt="Web Attack Detection engine dashboard mockup"></div>
-            <div class="project-info"><h3>Web Attack Detection <small>(CSIC2010 Intrusion Detection)</small></h3><p>A machine learning system that detects malicious web traffic using the CSIC2010 dataset, comparing two feature-engineering approaches across eight different models to identify the most reliable detection pipeline — currently being written up as a research paper.</p><div class="tags"><span>Python</span><span>Scikit-learn</span><span>Feature Engineering</span><span>Cybersecurity</span></div></div>
-          </article>
-          <div class="carousel-controls"><button class="carousel-button" id="previous-project" aria-label="Previous project">←</button><span id="project-count">01 / 02</span><button class="carousel-button" id="next-project" aria-label="Next project">→</button></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="content-section" data-formation="experience">
-      <div class="section-inner reveal-group">
-        <p class="section-label">05 / 07 <i>—</i> EXPERIENCE &amp; TRAINING</p>
-        <h2>Experience <em>&amp;</em> Training</h2>
-        <div class="timeline">
-          <article class="timeline-item"><span class="timeline-dot green"></span><div><p class="timeline-org">NTI</p><h3>Machine Learning Training</h3></div><span class="status completed">Completed</span></article>
-          <article class="timeline-item"><span class="timeline-dot blue"></span><div><p class="timeline-org">DEPI</p><h3>Data Analysis Training</h3></div><span class="status in-progress">In Progress</span></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="certificates" class="content-section" data-formation="certificates">
-      <div class="section-inner reveal-group">
-        <p class="section-label">06 / 07 <i>—</i> CERTIFICATES</p>
-        <h2>Certi<em>ficates</em></h2>
-        <div class="certificates-grid">
-          <article class="certificate"><a class="certificate-thumb" href="assets/certificates/nti-machine-learning.jpg" target="_blank" rel="noreferrer"><img src="assets/certificates/nti-machine-learning.jpg" alt="NTI &amp; ITIDA Machine Learning Training certificate"><span>View Certificate ↗</span></a><div><h3>Machine Learning Training</h3><p class="certificate-org">NTI &amp; ITIDA</p><p>Aug 16 – Sep 10, 2026 · 120 hours · Score 85.5%</p><p class="certificate-sign">Signed by Eng. Ahmed El Zaher (ITIDA CEO) &amp; Prof. Ahmed Khattab (NTI Director)</p></div></article>
-          <article class="certificate"><a class="certificate-thumb" href="assets/certificates/gci-world-tokyo.jpg" target="_blank" rel="noreferrer"><img src="assets/certificates/gci-world-tokyo.jpg" alt="GCI World April 2026 certificate from The University of Tokyo"><span>View Certificate ↗</span></a><div><h3>GCI World — April 2026</h3><p class="certificate-org">The University of Tokyo, Matsuo-Iwasawa Laboratory</p><p>Issued 31 Aug 2026</p><p class="certificate-sign">Signed by Prof. Yutaka Matsuo &amp; Assoc. Prof. Yusuke Iwasawa</p></div></article>
-        </div>
-      </div>
-    </section>
-
-  <section id="content" class="content-section" data-formation="content">
-    <div class="section-inner narrow reveal-group">
-      <p class="section-label">07 / 07 <i>—</i> CONTENT</p>
-      <h2>Creating <em>Content</em></h2>
-      <p class="body-copy">I break down tech and AI topics for other students — main home is TikTok, and I've started posting on Instagram too. No fluff, just what actually helps things click.</p>
-      <div class="content-links">
-        <a class="content-link" href="https://www.tiktok.com/@ahmedagiza_" aria-label="TikTok — Educational Tech Content" target="_blank" rel="noreferrer"><span class="tiktok-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"/></svg></span><span><b>EDUCATIONAL TECH CONTENT</b><small>Sharing knowledge, one video at a time</small></span><i>↗</i></a>
-        <a class="content-link" href="https://www.instagram.com/ahmedagiza._/" aria-label="Instagram" target="_blank" rel="noreferrer"><span class="instagram-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg></span><span><b>BEHIND THE SCENES</b><small>Quicker drops, more often</small></span><i>↗</i></a>
-      </div>
-    </div>
-  </section>
-  </main>
-
-  <footer id="contact" data-formation="contact">
-    <div class="section-inner footer-inner reveal-group">
-      <p class="section-label">GET IN TOUCH</p>
-      <h2>Get In <em>Touch</em></h2>
-      <p class="footer-intro">Let's build something meaningful.</p>
-      <div class="contact-details"><a href="mailto:vhmedagiza@gmail.com" aria-label="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt=""></a><a href="https://linkedin.com/in/vhmed-agiza" target="_blank" rel="noreferrer" aria-label="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt=""></a><a href="https://github.com/ahmedagiza" target="_blank" rel="noreferrer" aria-label="GitHub"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt=""></a></div>
-      <a class="button" href="mailto:vhmedagiza@gmail.com">Send Message <span>→</span></a>
-    </div>
-    <div class="bottom-bar"><span>Ahmed Agiza / AI Enthusiast | IoT</span><span>Thanks for visiting</span></div>
-  </footer>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="section wrap work-exhibit" id="work"><div class="work-rail"><div class="rail-inner"><p class="eyebrow">Case studies</p><h2>Selected <br>work<span>.</span></h2><nav class="work-index" aria-label="Jump to a project"><a href="#case-global-development">Income, health &amp; inflation</a>
+<a href="#case-predictive-maintenance">Predictive maintenance</a>
+<a href="#case-sales-analytics">Retail sales analytics</a>
+<a href="#case-web-attack-detection">Web attack detection</a></nav></div></div><div class="workgrid"><article class="showcase" id="case-global-development"><div class="project-reveal"><div class="project-card">
+    <div class="project-overview"><div class="caseart"><img src="assets/projects/life-expectancy.svg"  sizes="(max-width:600px) 96px, 180px" alt="Average life expectancy in the report: North America 76.7 years and Sub-Saharan Africa 50.5 years." loading="lazy" decoding="async" width="1600" height="900"></div>
+    <div class="casedata"><p class="eyebrow">Power BI · Global development</p><h3>Income, health &amp; inflation</h3><p>An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005.</p><ul class="chips"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul></div></div>
+    <p class="decision-note">I removed 28 aggregate rows so each country was compared with other countries on the same basis.</p><details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>How do income, life expectancy and inflation vary between countries and regions in the same period?</dd><dt>Approach</dt><dd>In Power Query, I removed 28 aggregate rows, standardised country names and mapped countries to regions. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.</dd><dt>Outcome</dt><dd>North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.</dd></dl>
+    <div class="story-links"><a class="quiet repo" href="https://lnkd.in/p/dZ7X9dF5">Watch the Power BI walkthrough</a><a href="projects/global-development/index.html">Project permalink</a></div></details>
+    </div></div></article>
+<article class="showcase" id="case-predictive-maintenance"><div class="project-reveal"><div class="project-card">
+    <div class="project-overview"><div class="caseart"><img src="assets/projects/predictive-maintenance-720.webp" srcset="assets/projects/predictive-maintenance-720.webp 720w, assets/projects/predictive-maintenance-1600.webp 1600w" sizes="(max-width:600px) 96px, 180px" alt="A vibration sensor with a red cable mounted beside an industrial spindle." loading="lazy" decoding="async" width="1600" height="900"></div>
+    <div class="casedata"><p class="eyebrow">Industrial machine learning</p><h3>Predictive maintenance</h3><p>A dashboard for reading machine conditions and spotting potential failures in sensor data.</p><ul class="chips"><li>Python</li><li>Streamlit</li><li>Machine learning</li></ul></div></div>
+    <details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>Can a maintenance team use a machine’s operating conditions to tell when it may need attention?</dd><dt>Approach</dt><dd>Our four-person team used the AI4I 2020 predictive maintenance dataset. We prepared the sensor readings, engineered features and trained models to identify failure risk.</dd><dt>Outcome</dt><dd>We built a Streamlit dashboard that connects a prediction with its explanation and a maintenance recommendation. The interface brings the model output into the same view as the operating conditions behind it.</dd></dl>
+    <div class="story-links"><a class="quiet repo" href="https://github.com/vhmedagiza/ML_predict_Machine_Failure">View repository</a><a href="projects/predictive-maintenance/index.html">Project permalink</a></div></details>
+    </div></div></article>
+<article class="showcase" id="case-sales-analytics"><div class="project-reveal"><div class="project-card">
+    <div class="project-overview"><div class="caseart"><img src="assets/projects/sales-analytics-720.webp" srcset="assets/projects/sales-analytics-720.webp 720w, assets/projects/sales-analytics-1600.webp 1600w" sizes="(max-width:600px) 96px, 180px" alt="A curling receipt, barcode-labelled boxes and a scanner at a retail checkout." loading="lazy" decoding="async" width="1600" height="900"></div>
+    <div class="casedata"><p class="eyebrow">Business intelligence</p><h3>Retail sales analytics</h3><p>A Power BI dashboard for exploring sales trends, customer distribution and quarterly performance.</p><ul class="chips"><li>Power BI</li><li>Power Query</li><li>Excel</li></ul></div></div>
+    <details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>How can a retail team compare quarterly performance and see which customers account for its sales?</dd><dt>Approach</dt><dd>The workflow starts with cleaning and modelling retail data in Power Query. Excel Pivot Tables summarise sales and customers before the results are presented in Power BI.</dd><dt>Outcome</dt><dd>The interactive report brings trends, top customers and customer distribution into a single dashboard. Quarterly views support comparisons across reporting periods.</dd></dl>
+    <div class="story-links"><a href="projects/sales-analytics/index.html">Project permalink</a></div></details>
+    </div></div></article>
+<article class="showcase" id="case-web-attack-detection"><div class="project-reveal"><div class="project-card">
+    <div class="project-overview"><div class="caseart"><img src="assets/projects/web-attack-detection-720.webp" srcset="assets/projects/web-attack-detection-720.webp 720w, assets/projects/web-attack-detection-1600.webp 1600w" sizes="(max-width:600px) 96px, 180px" alt="Red and black Ethernet cables connected to a rack-mounted network switch." loading="lazy" decoding="async" width="1600" height="900"></div>
+    <div class="casedata"><p class="eyebrow">Security analytics</p><h3>Web attack detection</h3><p>A comparison of how different models distinguish suspicious HTTP requests from ordinary traffic.</p><ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Feature engineering</li></ul></div></div>
+    <details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>How much does the representation of an HTTP request change a model’s ability to recognise malicious traffic?</dd><dt>Approach</dt><dd>Using labelled requests from CSIC 2010, the project compared two ways to represent each request as features. Eight machine learning models were evaluated across those representations.</dd><dt>Outcome</dt><dd>The study gives a structured comparison of the detection pipelines, so the choice of features can be considered alongside the choice of model.</dd></dl>
+    <div class="story-links"><a href="projects/web-attack-detection/index.html">Project permalink</a></div></details>
+    </div></div></article></div></section>
+<section class="section wrap demos" id="lab"><div class="sectionhead"><h2>Interactive demos<span>.</span></h2></div>
+<p class="sectionintro">Rank a search result, forecast demand, or see how a change in audience shifts an A/B test.</p>
+<div class="demo-list"><article class="demo-item">
+    <button type="button" class="demo-cover" id="open-retrieval" aria-expanded="false" aria-controls="demo-retrieval">
+    <span class="labart art-search" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="demo-copy"><span class="label">Search ranking</span><strong>Retrieval bench</strong><span class="demo-question">Which results rise when a title match carries more weight?</span>
+    <span class="demo-action"><i aria-hidden="true"></i><span>Run demo</span></span></span></button>
+    <div class="demo-panel" id="demo-retrieval" role="region" aria-labelledby="open-retrieval" hidden>
+    <h3>Retrieval bench</h3><section class="bench" data-lab="retrieval" aria-label="Interactive experiment"><div class="controls"><label for="query">Search the notes</label><input id="query" type="search" value="forecast demand" maxlength="240"><label for="boost">Title weighting</label><select id="boost"><option value="0">BM25 only</option><option value="1">Moderate title boost</option><option value="4">Strong title boost</option></select></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/retrieval.html">Method and rebuild notes</a></div>
+    <noscript><a href="labs/retrieval.html">Open Retrieval bench</a></noscript></article>
+<article class="demo-item">
+    <button type="button" class="demo-cover" id="open-forecast" aria-expanded="false" aria-controls="demo-forecast">
+    <span class="labart art-demand" aria-hidden="true"></span><span class="demo-copy"><span class="label">Time series</span><strong>Demand forecaster</strong><span class="demo-question">Can a model predict daily demand better than last week’s sales?</span>
+    <span class="demo-action"><i aria-hidden="true"></i><span>Run demo</span></span></span></button>
+    <div class="demo-panel" id="demo-forecast" role="region" aria-labelledby="open-forecast" hidden>
+    <h3>Demand forecaster</h3><section class="bench" data-lab="forecast" aria-label="Interactive experiment"><div class="controls"><label for="fold">Backtest window</label><select id="fold"><option value="0">Days 169–182</option><option value="1">Days 183–196</option><option value="2">Days 197–210</option></select></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/forecast.html">Method and rebuild notes</a></div>
+    <noscript><a href="labs/forecast.html">Open Demand forecaster</a></noscript></article>
+<article class="demo-item">
+    <button type="button" class="demo-cover" id="open-experiment" aria-expanded="false" aria-controls="demo-experiment">
+    <span class="labart art-lens" aria-hidden="true"><i></i><i></i></span><span class="demo-copy"><span class="label">A/B testing</span><strong>Experiment lens</strong><span class="demo-question">How does the device mix change a conversion result?</span>
+    <span class="demo-action"><i aria-hidden="true"></i><span>Run demo</span></span></span></button>
+    <div class="demo-panel" id="demo-experiment" role="region" aria-labelledby="open-experiment" hidden>
+    <h3>Experiment lens</h3><section class="bench" data-lab="experiment" aria-label="Interactive experiment"><div class="controls"><table><thead><tr><th>Device</th><th>A · converted / total</th><th>B · converted / total</th></tr></thead><tbody><tr><th>Desktop</th><td>400 / 2,000</td><td>220 / 1,000</td></tr><tr><th>Mobile</th><td>50 / 1,000</td><td>210 / 3,500</td></tr></tbody></table><p>Observed aggregate conversion: A 15.00% · B 9.56%.</p><label for="share">Mobile share of the target audience · <output id="share-label" for="share">50%</output></label><input id="share" type="range" min="0" max="100" step="5" value="50"></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/experiment.html">Method and rebuild notes</a></div>
+    <noscript><a href="labs/experiment.html">Open Experiment lens</a></noscript></article></div></section>
+<section class="section wrap about" id="about"><figure><img src="assets/profile.jpg" width="1254" height="1254" alt="Ahmed Agiza"><figcaption>Giza, Egypt</figcaption></figure><div><p class="eyebrow">About me</p><h2>What I work on<span>.</span></h2><p class="lede">I like explaining AI in Egyptian Arabic. If I get stuck halfway through an explanation, that’s usually the part I go back and study.</p><p>I train models with NumPy and scikit-learn and put them in Streamlit so someone else can try them. I share what I learn on <a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a> and <a href="https://www.instagram.com/ahmedagiza._/">Instagram</a>.</p>
+<a class="caselink" href="assets/Ahmed_Agiza_CV.pdf">Read my CV</a></div></section><section id="education" class="section wrap education" aria-labelledby="edu-title"><div><h2 id="edu-title">Education<span>.</span></h2><p class="edu-year">Expected graduation <strong>2029</strong></p></div>
+<div class="degree"><p class="eyebrow">Menoufia National University</p><h3>B.Sc. in Computer Science and Artificial Intelligence</h3><p>Faculty of Computers and Artificial Intelligence</p><p class="track"><strong>Specialisation</strong> Internet of Things (IoT) &amp; Big Data Analysis (Data Engineering)</p><a class="textbtn" href="#credentials">View training certificates</a></div></section>
+<section id="credentials" class="section credentials"><div class="wrap"><div class="sectionhead"><div><p class="eyebrow">Training</p><h2>Certificates<span>.</span></h2></div></div>
+<div class="cert-grid"><article class="certificate"><a class="cert-preview" href="assets/credentials/gci-world.pdf" aria-label="Open GCI World · April 2026 certificate PDF"><img loading="lazy" src="assets/credentials/gci-world.webp" alt="GCI World · April 2026 certificate from The University of Tokyo"></a><div class="cert-info"><p class="eyebrow">The University of Tokyo</p><h3>GCI World · April 2026</h3><p>Data science · Issued 31 August 2026</p><a href="assets/credentials/gci-world.pdf">View original PDF</a></div></article>
+<article class="certificate"><a class="cert-preview" href="assets/credentials/machine-learning.pdf" aria-label="Open Machine Learning certificate PDF"><img loading="lazy" src="assets/credentials/machine-learning.webp" alt="Machine Learning certificate from NTI &amp; ITIDA"></a><div class="cert-info"><p class="eyebrow">NTI &amp; ITIDA</p><h3>Machine Learning</h3><p>120 hours · 16 August – 10 September 2026</p><a href="assets/credentials/machine-learning.pdf">View original PDF</a></div></article>
+<article class="certificate"><a class="cert-preview" href="assets/credentials/one-million-prompters.pdf" aria-label="Open 1 Million Prompters certificate PDF"><img loading="lazy" src="assets/credentials/one-million-prompters.webp" alt="1 Million Prompters certificate from Dubai Future Foundation"></a><div class="cert-info"><p class="eyebrow">Dubai Future Foundation</p><h3>1 Million Prompters</h3><p>Prompt engineering · Dubai Centre for Artificial Intelligence</p><a href="assets/credentials/one-million-prompters.pdf">View original PDF</a></div></article>
+<article class="certificate"><a class="cert-preview" href="assets/credentials/data-fundamentals.pdf" aria-label="Open Data Fundamentals certificate PDF"><img loading="lazy" src="assets/credentials/data-fundamentals.webp" alt="Data Fundamentals certificate from IBM SkillsBuild"></a><div class="cert-info"><p class="eyebrow">IBM SkillsBuild</p><h3>Data Fundamentals</h3><p>Completed 10 August 2026</p><a href="assets/credentials/data-fundamentals.pdf">View original PDF</a></div></article></div></div></section>
+</main>
+<footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
+<script defer src="digit-weights.js"></script><script defer src="digit-reader.js"></script><script defer src="motion.js?v=ribbons-1"></script><script defer src="studio.js?v=studio-intro-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script></body></html>
