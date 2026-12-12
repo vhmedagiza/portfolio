@@ -100,3 +100,7 @@
 @media(prefers-reduced-motion:reduce){.orbit-mark{animation:none}.orbit-mark:first-child{opacity:.22}}
 
 .decision-note{margin:0 clamp(1rem,2vw,1.6rem) 1rem;padding-left:.85rem;border-left:2px solid #dc5963;color:#dbd5d7;font-size:1rem;line-height:1.5;max-width:64ch}
+
+.hero #ink-pad{background:#141013 radial-gradient(circle,#514149 1px,transparent 1.25px) center/17px 17px}
+#shape-answer{display:block;margin:.5rem 0 .65rem;font-size:clamp(1.12rem,2.1vw,1.75rem);font-weight:650;line-height:1.12;overflow-wrap:anywhere}
+#shape-hint{line-height:1.45}
