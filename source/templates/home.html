@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090a">
+<title>Ahmed Agiza — Machine Learning &amp; Data Analysis</title>
+<meta name="description" content="Machine learning projects and hands-on data experiments by Ahmed Agiza, based in Giza, Egypt."><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="identity.css?v=threshold-1"></head>
+<body class="home"><canvas class="data-backdrop" aria-hidden="true"></canvas><div class="margin-tools" aria-hidden="true"><div class="orbit-slot slot-0"><span class="orbit-mark" style="--delay:-0s"><img src="assets/tools/python.svg" width="38" height="38" alt=""><span>Python</span></span><span class="orbit-mark" style="--delay:-30s"><img src="assets/tools/claude.svg" width="38" height="38" alt=""><span>Claude</span></span><span class="orbit-mark" style="--delay:-20s"><img src="assets/tools/scikitlearn.svg" width="38" height="38" alt=""><span>scikit-learn</span></span><span class="orbit-mark" style="--delay:-10s"><img src="assets/tools/linux.svg" width="38" height="38" alt=""><span>Linux</span></span></div><div class="orbit-slot slot-1"><span class="orbit-mark" style="--delay:-3s"><img src="assets/tools/chatgpt.svg" width="38" height="38" alt=""><span>ChatGPT</span></span><span class="orbit-mark" style="--delay:-33s"><img src="assets/tools/powerbi.svg" width="38" height="38" alt=""><span>Power BI</span></span><span class="orbit-mark" style="--delay:-23s"><img src="assets/tools/streamlit.svg" width="38" height="38" alt=""><span>Streamlit</span></span><span class="orbit-mark" style="--delay:-13s"><img src="assets/tools/github.svg" width="38" height="38" alt=""><span>GitHub</span></span></div><div class="orbit-slot slot-2"><span class="orbit-mark" style="--delay:-6s"><img src="assets/tools/java.svg" width="38" height="38" alt=""><span>Java</span></span><span class="orbit-mark" style="--delay:-36s"><img src="assets/tools/numpy.svg" width="38" height="38" alt=""><span>NumPy</span></span><span class="orbit-mark" style="--delay:-26s"><img src="assets/tools/sql.svg" width="38" height="38" alt=""><span>SQL</span></span><span class="orbit-mark" style="--delay:-16s"><img src="assets/tools/microsoftexcel.svg" width="38" height="38" alt=""><span>Excel</span></span></div></div><div class="side-track" aria-hidden="true"><i></i></div><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
+{{navigation}}
+<main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> AI &amp; data analysis · Giza, Egypt</p>
+<h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I study computer science and build projects around questions I can test. If a machine starts behaving differently, how early could I spot it in the sensor data?</p><p class="hero-note">I use Python and SQL to explore the data, then build a model or dashboard to make the findings easier to follow. In Power BI, I looked at how income and life expectancy vary across countries.</p>
+<div class="actions"><a class="button" href="#reader">Try the alert simulator</a><a class="textbtn" href="#work">Browse projects</a></div></div>
+<section class="reader alert-lab" id="reader" aria-labelledby="reader-title">
+  <div class="reader-top">
+    <p class="eyebrow">Predictive maintenance · Simulation</p>
+    <h2 id="reader-title">When should the machine alert you?</h2>
+    <p>Move the alarm threshold. See which faults you catch and how many false alerts you create.</p>
+  </div>
+  <div class="alert-controls">
+    <label for="alarm-threshold">Alarm threshold <output id="alarm-value" for="alarm-threshold">60</output></label>
+    <input id="alarm-threshold" type="range" min="0" max="100" value="60" step="1">
+    <div class="alert-scale" aria-hidden="true"><span>0 · More alerts</span><span>100 · Fewer alerts</span></div>
+  </div>
+  <figure class="alarm-figure">
+    <canvas id="alarm-chart" width="600" height="208" role="img" aria-label="Twelve simulated risk scores with the current threshold. The outcomes are listed below."></canvas>
+    <figcaption><span class="fault-key">● Fault</span><span>○ Normal</span><span class="threshold-key">┄ Threshold</span></figcaption>
+  </figure>
+  <dl class="alarm-results" id="alarm-results" aria-live="polite" aria-atomic="true">
+    <div><dt>Faults caught</dt><dd id="faults-caught">—</dd></div>
+    <div><dt>False alerts</dt><dd id="false-alerts">—</dd></div>
+    <div><dt>Faults missed</dt><dd id="faults-missed">—</dd></div>
+  </dl>
+  <details class="model-details"><summary>How the simulator works</summary><p>Each reading has a simulated risk score and a known outcome. A score at or above your threshold triggers an alert. The counts compare those alerts with the outcomes across all 12 readings.</p></details>
+  <noscript>Enable JavaScript to use the alert simulator.</noscript>
+</section></section>
+<section class="section wrap work-exhibit" id="work"><div class="work-rail"><div class="rail-inner"><p class="eyebrow">Case studies</p><h2>Selected <br>work<span>.</span></h2><nav class="work-index" aria-label="Jump to a project">{{choices}}</nav></div></div><div class="workgrid">{{cards}}</div></section>
+<section class="section wrap demos" id="lab"><div class="sectionhead"><h2>Interactive demos<span>.</span></h2></div>
+<p class="sectionintro">Rank a search result, forecast demand, or see how a change in audience shifts an A/B test.</p>
+<div class="demo-list">{{demos}}</div></section>
+<section class="section wrap about" id="about"><figure><img src="assets/profile.jpg" width="1254" height="1254" alt="Ahmed Agiza"><figcaption>Giza, Egypt</figcaption></figure><div><p class="eyebrow">About me</p><h2>What I work on<span>.</span></h2><p class="lede">I like explaining AI in Egyptian Arabic. If I get stuck halfway through an explanation, that’s usually the part I go back and study.</p><p>I train models with NumPy and scikit-learn and put them in Streamlit so someone else can try them. I share what I learn on <a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a> and <a href="https://www.instagram.com/ahmedagiza._/">Instagram</a>.</p>
+<a class="caselink" href="assets/Ahmed_Agiza_CV.pdf">Read my CV</a></div></section><section id="education" class="section wrap education" aria-labelledby="edu-title"><div><h2 id="edu-title">Education<span>.</span></h2><p class="edu-year">Expected graduation <strong>2029</strong></p></div>
+<div class="degree"><p class="eyebrow">Menoufia National University</p><h3>B.Sc. in Computer Science and Artificial Intelligence</h3><p>Faculty of Computers and Artificial Intelligence</p><p class="track"><strong>Specialisation</strong> Internet of Things (IoT) &amp; Big Data Analysis (Data Engineering)</p><a class="textbtn" href="#credentials">View training certificates</a></div></section>
+<section id="credentials" class="section credentials"><div class="wrap"><div class="sectionhead"><div><p class="eyebrow">Training</p><h2>Certificates<span>.</span></h2></div></div>
+<div class="cert-grid">{{certificates}}</div></div></section>
+</main>
+<footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
+<script defer src="alarm-simulator.js"></script><script defer src="motion.js?v=ribbons-1"></script><script defer src="studio.js?v=studio-intro-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script></body></html>

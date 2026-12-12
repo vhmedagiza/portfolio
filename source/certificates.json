@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "gci-world",
+    "title": "GCI World · April 2026",
+    "issuer": "The University of Tokyo",
+    "detail": "Data science · Issued 31 August 2026"
+  },
+  {
+    "slug": "machine-learning",
+    "title": "Machine Learning",
+    "issuer": "NTI & ITIDA",
+    "detail": "120 hours · 16 August – 10 September 2026"
+  },
+  {
+    "slug": "one-million-prompters",
+    "title": "1 Million Prompters",
+    "issuer": "Dubai Future Foundation",
+    "detail": "Prompt engineering · Dubai Centre for Artificial Intelligence"
+  },
+  {
+    "slug": "data-fundamentals",
+    "title": "Data Fundamentals",
+    "issuer": "IBM SkillsBuild",
+    "detail": "Completed 10 August 2026"
+  }
+]

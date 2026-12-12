@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "global-development",
+    "title": "Income, health & inflation",
+    "category": "Power BI · Global development",
+    "summary": "An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005.",
+    "question": "How do income, life expectancy and inflation vary between countries and regions in the same period?",
+    "approach": "In Power Query, I removed 28 aggregate rows, standardised country names and mapped countries to regions. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.",
+    "outcome": "North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "Power Query"
+    ],
+    "dataset": "Country indicators, circa 2005",
+    "cover": "assets/projects/life-expectancy.svg",
+    "art": "assets/projects/global-development-1600.webp",
+    "responsive": false,
+    "alt": "Average life expectancy in the report: North America 76.7 years and Sub-Saharan Africa 50.5 years.",
+    "caption": "Regional averages from the published Power BI analysis",
+    "post": "https://lnkd.in/p/dZ7X9dF5",
+    "decision": "I removed 28 aggregate rows so each country was compared with other countries on the same basis."
+  },
+  {
+    "slug": "predictive-maintenance",
+    "title": "Predictive maintenance",
+    "category": "Industrial machine learning",
+    "summary": "A dashboard for reading machine conditions and spotting potential failures in sensor data.",
+    "question": "Can a maintenance team use a machine’s operating conditions to tell when it may need attention?",
+    "approach": "Our four-person team used the AI4I 2020 predictive maintenance dataset. We prepared the sensor readings, engineered features and trained models to identify failure risk.",
+    "outcome": "We built a Streamlit dashboard that connects a prediction with its explanation and a maintenance recommendation. The interface brings the model output into the same view as the operating conditions behind it.",
+    "tags": [
+      "Python",
+      "Streamlit",
+      "Machine learning"
+    ],
+    "dataset": "AI4I 2020",
+    "cover": "assets/projects/predictive-maintenance-720.webp",
+    "art": "assets/projects/predictive-maintenance-1600.webp",
+    "alt": "A vibration sensor with a red cable mounted beside an industrial spindle.",
+    "repo": "https://github.com/vhmedagiza/ML_predict_Machine_Failure",
+    "responsive": true
+  },
+  {
+    "slug": "sales-analytics",
+    "title": "Retail sales analytics",
+    "category": "Business intelligence",
+    "summary": "A Power BI dashboard for exploring sales trends, customer distribution and quarterly performance.",
+    "question": "How can a retail team compare quarterly performance and see which customers account for its sales?",
+    "approach": "The workflow starts with cleaning and modelling retail data in Power Query. Excel Pivot Tables summarise sales and customers before the results are presented in Power BI.",
+    "outcome": "The interactive report brings trends, top customers and customer distribution into a single dashboard. Quarterly views support comparisons across reporting periods.",
+    "tags": [
+      "Power BI",
+      "Power Query",
+      "Excel"
+    ],
+    "dataset": "Retail sales",
+    "cover": "assets/projects/sales-analytics-720.webp",
+    "art": "assets/projects/sales-analytics-1600.webp",
+    "alt": "A curling receipt, barcode-labelled boxes and a scanner at a retail checkout.",
+    "responsive": true
+  },
+  {
+    "slug": "web-attack-detection",
+    "title": "Web attack detection",
+    "category": "Security analytics",
+    "summary": "A comparison of how different models distinguish suspicious HTTP requests from ordinary traffic.",
+    "question": "How much does the representation of an HTTP request change a model’s ability to recognise malicious traffic?",
+    "approach": "Using labelled requests from CSIC 2010, the project compared two ways to represent each request as features. Eight machine learning models were evaluated across those representations.",
+    "outcome": "The study gives a structured comparison of the detection pipelines, so the choice of features can be considered alongside the choice of model.",
+    "tags": [
+      "Python",
+      "Scikit-learn",
+      "Feature engineering"
+    ],
+    "dataset": "CSIC 2010",
+    "cover": "assets/projects/web-attack-detection-720.webp",
+    "art": "assets/projects/web-attack-detection-1600.webp",
+    "alt": "Red and black Ethernet cables connected to a rack-mounted network switch.",
+    "responsive": true
+  }
+]
