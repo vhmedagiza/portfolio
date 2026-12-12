@@ -25,30 +25,12 @@
 
 <main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> AI &amp; data analysis · Giza, Egypt</p>
 <h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I study computer science and build projects around questions I can test. If a machine starts behaving differently, how early could I spot it in the sensor data?</p><p class="hero-note">I use Python and SQL to explore the data, then build a model or dashboard to make the findings easier to follow. In Power BI, I looked at how income and life expectancy vary across countries.</p>
-<div class="actions"><a class="button" href="#reader">Try the alert simulator</a><a class="textbtn" href="#work">Browse projects</a></div></div>
-<section class="reader alert-lab" id="reader" aria-labelledby="reader-title">
-  <div class="reader-top">
-    <p class="eyebrow">Predictive maintenance · Simulation</p>
-    <h2 id="reader-title">When should the machine alert you?</h2>
-    <p>Move the alarm threshold. See which faults you catch and how many false alerts you create.</p>
-  </div>
-  <div class="alert-controls">
-    <label for="alarm-threshold">Alarm threshold <output id="alarm-value" for="alarm-threshold">60</output></label>
-    <input id="alarm-threshold" type="range" min="0" max="100" value="60" step="1">
-    <div class="alert-scale" aria-hidden="true"><span>0 · More alerts</span><span>100 · Fewer alerts</span></div>
-  </div>
-  <figure class="alarm-figure">
-    <canvas id="alarm-chart" width="600" height="208" role="img" aria-label="Twelve simulated risk scores with the current threshold. The outcomes are listed below."></canvas>
-    <figcaption><span class="fault-key">● Fault</span><span>○ Normal</span><span class="threshold-key">┄ Threshold</span></figcaption>
-  </figure>
-  <dl class="alarm-results" id="alarm-results" aria-live="polite" aria-atomic="true">
-    <div><dt>Faults caught</dt><dd id="faults-caught">—</dd></div>
-    <div><dt>False alerts</dt><dd id="false-alerts">—</dd></div>
-    <div><dt>Faults missed</dt><dd id="faults-missed">—</dd></div>
-  </dl>
-  <details class="model-details"><summary>How the simulator works</summary><p>Each reading has a simulated risk score and a known outcome. A score at or above your threshold triggers an alert. The counts compare those alerts with the outcomes across all 12 readings.</p></details>
-  <noscript>Enable JavaScript to use the alert simulator.</noscript>
-</section></section>
+<div class="actions"><a class="button" href="#reader">Try the digit reader</a><a class="textbtn" href="#work">Browse projects</a></div></div>
+<section class="reader" id="reader" aria-labelledby="reader-title">
+<div class="reader-top"><p class="eyebrow">Handwriting recognition · MNIST</p><h2 id="reader-title">Write a digit. Test the model.</h2><p>Draw one digit from 0 to 9, then choose Read digit. You can use more than one stroke.</p></div>
+<div class="reader-grid"><div class="pad-frame"><canvas id="ink-pad" width="480" height="480" aria-label="Handwriting pad for one digit. Use your mouse, finger or pen.">Handwriting pad</canvas><span class="ink-invite" aria-hidden="true">Draw here</span></div><div class="readout"><p class="label">Prediction</p><output id="digit-answer" aria-live="polite">–</output><p id="digit-status">Waiting for ink</p></div></div>
+<div class="reader-foot"><button id="read-digit" type="button" disabled>Read digit</button><button id="clear-pad" type="button">Clear</button></div>
+<details class="model-details"><summary>How does it read my writing?</summary><p>Your strokes are centred and resized to a 14 × 14 grid. A neural network trained on MNIST scores the ten digits locally. An uncertain result asks you to redraw.</p></details><noscript>Enable JavaScript to read your drawing.</noscript></section></section>
 <section class="section wrap work-exhibit" id="work"><div class="work-rail"><div class="rail-inner"><p class="eyebrow">Case studies</p><h2>Selected <br>work<span>.</span></h2><nav class="work-index" aria-label="Jump to a project"><a href="#case-global-development">Income, health &amp; inflation</a>
 <a href="#case-predictive-maintenance">Predictive maintenance</a>
 <a href="#case-sales-analytics">Retail sales analytics</a>
@@ -109,4 +91,4 @@
 <article class="certificate"><a class="cert-preview" href="assets/credentials/data-fundamentals.pdf" aria-label="Open Data Fundamentals certificate PDF"><img loading="lazy" src="assets/credentials/data-fundamentals.webp" alt="Data Fundamentals certificate from IBM SkillsBuild"></a><div class="cert-info"><p class="eyebrow">IBM SkillsBuild</p><h3>Data Fundamentals</h3><p>Completed 10 August 2026</p><a href="assets/credentials/data-fundamentals.pdf">View original PDF</a></div></article></div></div></section>
 </main>
 <footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
-<script defer src="alarm-simulator.js"></script><script defer src="motion.js?v=ribbons-1"></script><script defer src="studio.js?v=studio-intro-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script></body></html>
+<script defer src="mnist-model.js"></script><script defer src="handwriting.js"></script><script defer src="motion.js?v=ribbons-1"></script><script defer src="studio.js?v=studio-intro-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script></body></html>

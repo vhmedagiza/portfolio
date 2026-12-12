@@ -11,4 +11,10 @@ A static portfolio for applied AI and data analysis. [Visit the live site](https
 
 ## Edit other content
 
-The homepage copy lives in `source/templates/home.html`. Certificate metadata lives in `source/certificates.json`. Run the same build command after editing either. The alert simulator lives in `alarm-simulator.js` and uses simulated risk scores so visitors can explore the trade-off between false alerts and missed faults.
+The homepage copy lives in `source/templates/home.html`. Certificate metadata lives in `source/certificates.json`. Run the same build command after editing either.
+
+## Handwriting recognition
+
+Draw a single Western digit (0–9) and press **Read digit**. Multiple strokes are supported. Inference runs entirely in the browser using the bundled MNIST model. The pad requests a redraw when the model is uncertain. Its input is the actual drawing, sampled on a fixed grid independently of the display size.
+
+The browser classifier ranked 9,754 of 10,000 MNIST test images correctly. With the score cutoff enabled, it returned a digit for 9,736 test images, including 9,628 correct results. Accuracy on fresh mouse or touch drawings can differ.
