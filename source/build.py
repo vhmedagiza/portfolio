@@ -107,5 +107,5 @@ for entry in json.loads((ROOT / "certificates.json").read_text()):
         path = DIST / "assets" / "credentials" / (entry["slug"] + "." + ext)
         if not path.is_file():
             raise FileNotFoundError(path)
-    certificates.append(render('''<article class="certificate"><a class="cert-preview" href="assets/credentials/{{slug}}.pdf" aria-label="Open {{title}} certificate PDF"><img loading="lazy" src="assets/credentials/{{slug}}.webp" alt="{{title}} certificate from {{issuer}}"></a><div class="cert-info"><p class="eyebrow">{{issuer}}</p><h3>{{title}}</h3><p>{{detail}}</p><a href="assets/credentials/{{slug}}.pdf">View original PDF</a></div></article>''', fields))
+    certificates.append(render((ROOT / "templates" / "credential.html").read_text(), fields))
 (DIST / "index.html").write_text(render(template, {"count":f"{len(projects):02d}", "navigation": navigation(""), "cards": "\n".join(cards), "demos": "\n".join(demos), "choices": "\n".join(choices),"certificates": "\n".join(certificates)}))

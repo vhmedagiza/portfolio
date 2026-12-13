@@ -11,7 +11,7 @@ A static portfolio for applied AI and data analysis. [Visit the live site](https
 
 ## Edit other content
 
-The homepage copy lives in `source/templates/home.html`. Certificate metadata lives in `source/certificates.json`. Run the same build command after editing either.
+The homepage copy lives in `source/templates/home.html`. Certificate metadata including title, issuer, topic, date and detail lives in `source/certificates.json`. Run the same build command after editing either.
 
 ## Handwriting recognition
 

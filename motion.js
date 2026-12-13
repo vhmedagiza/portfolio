@@ -1,9 +1,9 @@
-// Only the page indicators, profile and credentials respond to scrolling.
+// Only the page indicators, profile respond to scrolling.
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const meter = document.querySelector('.scroll-meter');
   const side = document.querySelector('.side-track i');
-  const nodes = [...document.querySelectorAll('.certificate,.about figure,.intro')];
+  const nodes = [...document.querySelectorAll('.about figure')];
   let pending = false;
   function paint() {
     pending = false;
@@ -24,7 +24,7 @@
   function queue() {
     if (!pending) { pending = true; requestAnimationFrame(paint); }
   }
-  for (const area of document.querySelectorAll('.cert-preview,.about figure')) {
+  for (const area of document.querySelectorAll('.about figure')) {
     function reset() {
       area.style.removeProperty('--mx');
       area.style.removeProperty('--my');

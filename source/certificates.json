@@ -1,26 +1,34 @@
 [
   {
-    "slug": "gci-world",
-    "title": "GCI World · April 2026",
-    "issuer": "The University of Tokyo",
-    "detail": "Data science · Issued 31 August 2026"
-  },
-  {
     "slug": "machine-learning",
     "title": "Machine Learning",
     "issuer": "NTI & ITIDA",
-    "detail": "120 hours · 16 August – 10 September 2026"
+    "date": "16 Aug – 10 Sep 2026",
+    "detail": "120 hours of training, including 90 hours of technical instruction and 30 hours of freelancing.",
+    "topic": "Summer training"
   },
   {
-    "slug": "one-million-prompters",
-    "title": "1 Million Prompters",
-    "issuer": "Dubai Future Foundation",
-    "detail": "Prompt engineering · Dubai Centre for Artificial Intelligence"
+    "slug": "gci-world",
+    "title": "GCI World",
+    "issuer": "The University of Tokyo",
+    "date": "Issued 31 Aug 2026",
+    "detail": "Data science theory and implementation with the Matsuo-Iwasawa Laboratory. Passed the final assessment for the April 2026 cohort.",
+    "topic": "Data science"
   },
   {
     "slug": "data-fundamentals",
     "title": "Data Fundamentals",
     "issuer": "IBM SkillsBuild",
-    "detail": "Completed 10 August 2026"
+    "date": "Completed 10 Aug 2026",
+    "detail": "Completed the Data Fundamentals learning plan through IBM SkillsBuild.",
+    "topic": "Data literacy"
+  },
+  {
+    "slug": "one-million-prompters",
+    "title": "1 Million Prompters",
+    "issuer": "Dubai Future Foundation",
+    "date": "Dubai Centre for Artificial Intelligence",
+    "detail": "Prompt engineering for generative AI, with applications in productivity, problem solving and knowledge creation.",
+    "topic": "Generative AI"
   }
 ]
