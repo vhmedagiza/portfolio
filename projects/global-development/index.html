@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Income, health &amp; inflation — Ahmed Agiza</title><meta name="description" content="An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005."><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../identity.css?v=ribbons-1"><link rel="icon" href="../../assets/mark.svg"></head>
+<title>Income, health &amp; inflation — Ahmed Agiza</title><meta name="description" content="An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005."><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../identity.css?v=ribbons-1"><link rel="stylesheet" href="../../gallery.css"><link rel="icon" href="../../assets/mark.svg"></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="site-head">
   <div class="wrap nav-shell">
     <a class="signature" href="../../index.html#intro" aria-label="Ahmed Agiza, introduction">
@@ -20,7 +20,27 @@
 </header>
 <script defer src="../../navigation.js?v=toolkit-1"></script>
 
-<main id="main" class="wrap detail"><p class="label kicker"><span class="line"></span>Power BI · Global development</p><h1>Income, health &amp; inflation</h1><p class="lead">An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005.</p><ul class="chips"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
-<figure class="detailimg"><img src="../../assets/projects/global-development-1600.webp"  sizes="(max-width:1380px) 91vw, 1240px" decoding="async" alt="Average life expectancy in the report: North America 76.7 years and Sub-Saharan Africa 50.5 years." width="1200" height="675"><figcaption>Regional averages from the published Power BI analysis</figcaption></figure>
-<div class="study"><h2>The <em>question</em></h2><p>How do income, life expectancy and inflation vary between countries and regions in the same period?</p><h2>The <em>approach</em></h2><p>In Power Query, I removed 28 aggregate rows, standardised country names and mapped countries to regions. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.</p><h2>The <em>outcome</em></h2><p>North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.</p></div>
-<a class="quiet repo" href="https://lnkd.in/p/dZ7X9dF5">Watch the Power BI walkthrough</a> <a class="button" href="../../index.html#work">All projects</a></main></body></html>
+<main id="main" class="wrap standalone"><article class="case-page">
+  <header><p class="genre"><b>02</b> Power BI · Global development</p>
+    <h1>Income, health &amp; inflation</h1><p class="intro-result">Compare income, life expectancy and inflation across 235 countries in seven regions around 2005.</p>
+    <ul class="chips"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+  </header>
+  <figure><div class="comparison">
+  <p>Life expectancy <small>Years · c. 2005</small></p>
+  <div>North America <b>76.7</b></div><i style="--years:76.7%"></i>
+  <div>Sub-Saharan Africa <b>50.5</b></div><i style="--years:50.5%"></i>
+  <div class="scale"><span>0</span><span>50</span><span>100</span></div>
+  <strong class="gap-result">26.2 years apart</strong>
+</div>
+<figcaption>Regional averages from the published Power BI analysis</figcaption></figure>
+  <div class="case-body">
+    <section><h2>Question</h2><p>How do income, life expectancy and inflation vary between countries and regions in the same period?</p></section>
+    <section><h2>Approach</h2><p>I standardised country names in Power Query and mapped each country to its region. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.</p><p class="decision-note">I removed 28 aggregate rows so each country was compared with other countries on the same basis.</p></section>
+    <section><h2>Outcome</h2><p>North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.</p></section>
+    <section><h2>What to look for</h2><p>Compare countries within a region before interpreting a regional average. The snapshot shows an association between income and life expectancy, but cannot establish cause.</p></section>
+  </div>
+  <div class="references"><a class="quiet repo" href="https://lnkd.in/p/dZ7X9dF5">Watch the Power BI walkthrough</a></div>
+</article>
+
+<nav class="page-turn"><a href="../../index.html#case-global-development">← All projects</a><a href="../sales-analytics/index.html">Next · Retail sales analytics →</a></nav>
+</main><script defer src="../../gallery.js"></script></body></html>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
  <title>Ahmed Agiza monogram</title>
- <rect x=".7" y=".7" width="46.6" height="46.6" rx="13" fill="#171719" stroke="#4e4549" stroke-width="1.4"/>
- <path d="M6 34 17.5 10.5h3L30.8 34h-5.6l-2.6-6.1h-8.5L11.3 34zm10.1-10.6h4.6l-2.2-5.9z" fill="#f4f2ef" fill-rule="evenodd"/>
- <path d="M26 19.6c1.7-2.1 4.3-3.3 7.3-3.3 3.1 0 5.4 1 7.4 3l-3.1 3.1a6.2 6.2 0 0 0-4.3-1.8c-2.2 0-4 1.2-5 3.1zm4.1 5.6H42v7.1c-2.1 1.9-5.1 3.1-8.3 3.1h-1l-1.9-4.5c2.3.8 5.1.7 6.8-.7v-1.2h-5.9z" fill="#ff555e"/>
+ <rect x=".7" y=".7" width="46.6" height="46.6" rx="13" fill="#171719" stroke="#45484e" stroke-width="1.4"/>
+ <path d="M6 34 17.5 10.5h3L30.8 34h-5.6l-2.6-6.1h-8.5L11.3 34zm10.1-10.6h4.6l-2.2-5.9z" fill="#eff1f4" fill-rule="evenodd"/>
+ <path d="M26 19.6c1.7-2.1 4.3-3.3 7.3-3.3 3.1 0 5.4 1 7.4 3l-3.1 3.1a6.2 6.2 0 0 0-4.3-1.8c-2.2 0-4 1.2-5 3.1zm4.1 5.6H42v7.1c-2.1 1.9-5.1 3.1-8.3 3.1h-1l-1.9-4.5c2.3.8 5.1.7 6.8-.7v-1.2h-5.9z" fill="#66aaff"/>
 </svg>

@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Web attack detection — Ahmed Agiza</title><meta name="description" content="A comparison of how different models distinguish suspicious HTTP requests from ordinary traffic."><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../identity.css?v=ribbons-1"><link rel="icon" href="../../assets/mark.svg"></head>
+<title>Web attack detection — Ahmed Agiza</title><meta name="description" content="A comparison of how different models distinguish suspicious HTTP requests from ordinary traffic."><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../identity.css?v=ribbons-1"><link rel="stylesheet" href="../../gallery.css"><link rel="icon" href="../../assets/mark.svg"></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="site-head">
   <div class="wrap nav-shell">
     <a class="signature" href="../../index.html#intro" aria-label="Ahmed Agiza, introduction">
@@ -20,7 +20,26 @@
 </header>
 <script defer src="../../navigation.js?v=toolkit-1"></script>
 
-<main id="main" class="wrap detail"><p class="label kicker"><span class="line"></span>Security analytics</p><h1>Web attack detection</h1><p class="lead">A comparison of how different models distinguish suspicious HTTP requests from ordinary traffic.</p><ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Feature engineering</li></ul>
-<figure class="detailimg"><img src="../../assets/projects/web-attack-detection-1600.webp" srcset="../../assets/projects/web-attack-detection-720.webp 720w, ../../assets/projects/web-attack-detection-1600.webp 1600w" sizes="(max-width:1380px) 91vw, 1240px" decoding="async" alt="Red and black Ethernet cables connected to a rack-mounted network switch." width="1200" height="675"><figcaption>AI-generated cover · CSIC 2010</figcaption></figure>
-<div class="study"><h2>The <em>question</em></h2><p>How much does the representation of an HTTP request change a model’s ability to recognise malicious traffic?</p><h2>The <em>approach</em></h2><p>Using labelled requests from CSIC 2010, the project compared two ways to represent each request as features. Eight machine learning models were evaluated across those representations.</p><h2>The <em>outcome</em></h2><p>The study gives a structured comparison of the detection pipelines, so the choice of features can be considered alongside the choice of model.</p></div>
- <a class="button" href="../../index.html#work">All projects</a></main></body></html>
+<main id="main" class="wrap standalone"><article class="case-page">
+  <header><p class="genre"><b>04</b> Security analytics</p>
+    <h1>Web attack detection</h1><p class="intro-result">Eight models were evaluated using two ways of representing the same HTTP requests.</p>
+    <ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Feature engineering</li></ul>
+  </header>
+  <figure><div class="diagram model-map">
+  <div class="diagram-name">Model comparison <small>CSIC 2010</small></div>
+  <div class="model-row"><span>Features A</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="model-row"><span>Features B</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="model-key">2 feature sets <b>×</b> 8 models</div>
+</div>
+<figcaption>Each column represents one model tested with both feature sets.</figcaption></figure>
+  <div class="case-body">
+    <section><h2>Question</h2><p>How much does the representation of an HTTP request change a model’s ability to recognise malicious traffic?</p></section>
+    <section><h2>Approach</h2><p>Using labelled requests from CSIC 2010, the project compared two ways to represent each request as features. Eight machine learning models were evaluated across those representations.</p></section>
+    <section><h2>Outcome</h2><p>The study gives a structured comparison of the detection pipelines, so the choice of features can be considered alongside the choice of model.</p></section>
+    <section><h2>What to look for</h2><p>To judge the effect of the input features, compare the same model across both representations before comparing different models.</p></section>
+  </div>
+  <div class="references"></div>
+</article>
+
+<nav class="page-turn"><a href="../../index.html#case-web-attack-detection">← All projects</a><a href="../predictive-maintenance/index.html">Next · Predictive maintenance →</a></nav>
+</main><script defer src="../../gallery.js"></script></body></html>

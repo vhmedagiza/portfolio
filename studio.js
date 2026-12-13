@@ -17,78 +17,82 @@ for (const button of demoCards) {
   });
 }
 
-// The two contour ribbons bend around the pointer and follow scroll depth.
+// Only the stars near the cursor form a moving constellation.
 (() => {
   const canvas = document.querySelector('.data-backdrop');
-  const ctx = canvas.getContext('2d');
+  const ctx = canvas?.getContext('2d');
   if (!ctx) return;
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let width = 0, height = 0, frame = 0, phase = 0;
-  let x = .82, y = .42, targetX = x, targetY = y, energy = 0;
-  const clamp = (n, low, high) => Math.max(low, Math.min(high,n));
-  function schedule() {
-    if (!frame && !document.hidden) frame = requestAnimationFrame(draw);
-  }
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const mouse = {x:0,y:0,active:false};
+  let stars=[],width,height,frame=0,light=0,previous=0;
+  const queue = () => {
+    if (!frame && !document.hidden) frame=requestAnimationFrame(draw);
+  };
   function resize() {
-    width = canvas.clientWidth; height = canvas.clientHeight;
-    const scale = Math.min(devicePixelRatio || 1,1.35);
-    canvas.width = Math.round(width * scale);
-    canvas.height = Math.round(height * scale);
+    width=canvas.clientWidth;
+    height=canvas.clientHeight;
+    const scale=Math.min(devicePixelRatio || 1,2);
+    canvas.width=Math.round(width*scale);
+    canvas.height=Math.round(height*scale);
     ctx.setTransform(scale,0,0,scale,0,0);
-    schedule();
+    // Stable positions across redraws and changes to motion preferences.
+    let seed=71;
+    const random=()=> (seed=seed*16807%2147483647)/2147483647;
+    stars=[];
+    const step=Math.max(52,Math.sqrt(width*height/620));
+    for(let y=0;y<height;y+=step) for(let x=0;x<width;x+=step) {
+      const px=x+random()*step,py=y+random()*step;
+      if(px>width || py>height) continue;
+      stars.push({x:px,y:py,r:.5+random()**3*1.45,alpha:.2+random()*.44});
+    }
+    queue();
   }
-  function draw() {
-    frame = 0;
-    const moving = !motion.matches;
-    const targetPhase = moving ? Math.min(12,scrollY/Math.max(1,height)*1.3) : 0;
-    if (moving) {
-      x += (targetX-x)*.18; y += (targetY-y)*.18;
-      phase += (targetPhase-phase)*.17;
-      energy *= .935;
-    } else { x=.82; y=.42; phase=0; energy=0; }
+  function draw(time) {
+    frame=0;
+    const dt=Math.min(70,time-previous || 16);
+    previous=time;
+    const on=mouse.active && !reduce.matches;
+    light=reduce.matches?0:light+((on?1:0)-light)*(1-Math.exp(-dt/105));
+    if(Math.abs(light-(on?1:0))<.008) light=on?1:0;
     ctx.clearRect(0,0,width,height);
-    const count = width<550 ? 16 : 25;
-    const steps = width<550 ? 38 : 64;
-    for (let bank=0;bank<2;bank++) {
-      for(let i=0;i<count;i++) {
-        const v=i/(count-1), hot=i%7===1;
-        ctx.beginPath();
-        for(let j=0;j<=steps;j++) {
-          const t=j/steps;
-          const bend = Math.sin(t*5.4+phase*.55+v*.85+bank*.6);
-          const crest = Math.cos(t*2.6-phase*.37+v*1.9);
-          let px = bank ? 1.08-.19*v+.11*bend-.14*crest : -.14+.23*v+.13*bend+.11*crest;
-          const py=t*1.24-.12, dx=px-x, dy=py-y;
-          const lens=Math.exp(-9*(dx*dx+dy*dy));
-          px += moving ? lens*.075*Math.sin(dy*9+dx*5)+.02*(x-.5)*bend : 0;
-          const sy=(py+(moving ? lens*.037*Math.cos(dx*9)*energy : 0))*height;
-          if(j===0) ctx.moveTo(px*width,sy); else ctx.lineTo(px*width,sy);
-        }
-        ctx.strokeStyle=hot ? 'rgba(244,67,81,.30)' : 'rgba(188,181,187,.105)';
-        ctx.lineWidth=hot ? 1.1 : .8;
-        ctx.stroke();
+    const near=[];
+    for(const s of stars) {
+      const d=light?Math.hypot(mouse.x-s.x,mouse.y-s.y):Infinity;
+      const strength=light*Math.max(0,1-d/200);
+      if(strength>0) near.push({...s,strength,d});
+      ctx.globalAlpha=Math.min(.96,s.alpha+strength*.58);
+      ctx.fillStyle=s.r>1.45?'#d9eeff':'#65acff';
+      ctx.beginPath();ctx.arc(s.x,s.y,s.r+strength*1.55,0,Math.PI*2);ctx.fill();
+      if(s.r>1.8 || strength>.6) {
+        ctx.globalAlpha*=.17;
+        ctx.beginPath();ctx.arc(s.x,s.y,s.r*2.6,0,Math.PI*2);ctx.fill();
       }
     }
-    if(moving && energy>.035) {
-      const radius=Math.min(150,width*.23);
-      const halo=ctx.createRadialGradient(x*width,y*height,0,x*width,y*height,radius);
-      halo.addColorStop(0,'rgba(219,43,58,'+(energy*.12)+')');
-      halo.addColorStop(1,'rgba(219,43,58,0)');
-      ctx.fillStyle=halo; ctx.fillRect(x*width-radius,y*height-radius,radius*2,radius*2);
+    ctx.strokeStyle='#83c4ff';
+    ctx.lineWidth=.9;
+    function line(a,b,alpha){
+      ctx.globalAlpha=alpha;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
     }
-    if(moving && (Math.abs(x-targetX)+Math.abs(y-targetY)>.001 || Math.abs(targetPhase-phase)>.003 || energy>.035)) schedule();
+    for(let i=0;i<near.length;i++) {
+      const a=near[i];
+      if(a.d<82) line(mouse,a,.54*a.strength);
+      for(let j=i+1;j<near.length;j++) {
+        const b=near[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<106) line(a,b,.87*Math.min(a.strength,b.strength)*(1-d/125));
+      }
+    }
+    ctx.globalAlpha=1;
+    if(light>0 && light<1) queue();
   }
-  function point(event) {
-    if(motion.matches || !event.isPrimary) return;
-    targetX=clamp(event.clientX/Math.max(width,1),0,1);
-    targetY=clamp(event.clientY/Math.max(height,1),0,1);
-    energy=1; schedule();
-  }
-  addEventListener('pointermove',point,{passive:true});
-  addEventListener('pointerdown',point,{passive:true});
-  addEventListener('scroll',()=>{if(!motion.matches)schedule();},{passive:true});
+  function leave(){mouse.active=false;queue()}
+  addEventListener('pointermove',e=>{
+    if(reduce.matches || e.pointerType!=='mouse' || e.target.closest?.('.reader,dialog')) return leave();
+    mouse.x=e.clientX;mouse.y=e.clientY;mouse.active=true;queue();
+  },{passive:true});
+  document.documentElement.addEventListener('pointerleave',leave);
+  addEventListener('blur',leave);
+  reduce.addEventListener('change',leave);
+  document.addEventListener('visibilitychange',leave);
   new ResizeObserver(resize).observe(canvas);
-  motion.addEventListener('change',schedule);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)schedule();});
   resize();
 })();

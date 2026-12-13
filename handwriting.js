@@ -45,6 +45,33 @@ function scoreDigit(pixels,model) {
   const status = document.getElementById('digit-status');
   const read = document.getElementById('read-digit');
   const pixels = new Float32Array(32 * 32);
+  const grid = document.getElementById('features').getContext('2d');
+  const ranking = document.getElementById('ranking');
+  let redraw = 0;
+  function paintGrid() {
+    redraw = 0;
+    const input = digitFeatures(pixels);
+    for (let i = 0; i < 196; i++) {
+      grid.fillStyle = input && input[i] > .01 ? 'rgba(135,203,255,' + Math.min(1,input[i]) + ')' : '#202e42';
+      grid.clearRect((i%14)*12,Math.floor(i/14)*12,12,12);
+      grid.fillRect((i%14)*12,Math.floor(i/14)*12,10,10);
+    }
+  }
+  paintGrid();
+  function showRanking(scores) {
+    const rows = scores.slice(0,3).map(({digit,score}) => {
+      const row = document.createElement('li');
+      const bar = document.createElement('progress');
+      bar.max = 1;
+      bar.value = score;
+      bar.setAttribute('aria-label','Score for '+digit);
+      const label = score<.001 ? '<0.1%' : (score*100).toFixed(1)+'%';
+      row.append(String(digit),bar,label);
+      return row;
+    });
+    ranking.querySelector('ol').replaceChildren(...rows);
+    ranking.hidden = !rows.length;
+  }
   let pointer = null;
   let last;
   function point(event) {
@@ -59,7 +86,7 @@ function scoreDigit(pixels,model) {
       const t = squared ? Math.max(0, Math.min(1, (x * dx + y * dy) / squared)) : 0;
       pixels[i] = Math.max(pixels[i], Math.min(1, 1.95 - Math.hypot(x - dx * t, y - dy * t)));
     }
-    ctx.fillStyle = ctx.strokeStyle = '#ff6874';
+    ctx.fillStyle = ctx.strokeStyle = '#76baff';
     ctx.lineWidth = 44;
     ctx.lineCap = 'round';
     ctx.beginPath();
@@ -69,13 +96,17 @@ function scoreDigit(pixels,model) {
     if (!squared) {
       ctx.beginPath();ctx.arc(next[0]*15,next[1]*15,22,0,Math.PI*2);ctx.fill();
     }
+    if (!redraw) redraw = requestAnimationFrame(paintGrid);
     last = next;
   }
   canvas.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.button !== 0 || pointer !== null) return;
+    if (example) reset();
+    replay.disabled = true;
     pointer = event.pointerId;
     canvas.setPointerCapture(pointer);
     last = point(event);
+    ranking.hidden = true;
     reader.classList.add('has-ink');
     answer.value = '–';
     status.textContent = 'Finish writing, then press Read digit.';
@@ -94,7 +125,7 @@ function scoreDigit(pixels,model) {
     read.disabled = false;
   }
   for (const name of ['pointerup','pointercancel','lostpointercapture']) canvas.addEventListener(name,finish);
-  read.addEventListener('click', () => {
+  function predict(sample = false) {
     const scores = scoreDigit(pixels,window.digitModel);
     let minY = 32, maxY = -1, minX = 32, maxX = -1;
     pixels.forEach((v,i) => {
@@ -102,22 +133,73 @@ function scoreDigit(pixels,model) {
       const x=i%32, y=Math.floor(i/32);
       minX=Math.min(minX,x);maxX=Math.max(maxX,x);minY=Math.min(minY,y);maxY=Math.max(maxY,y);
     });
-    if (Math.max(maxY-minY,maxX-minX)<6 || !scores.length || scores[0].score < .80 || scores[0].score-scores[1].score < .40) {
+    const valid = Math.max(maxY-minY,maxX-minX)>=6 && scores.length>0;
+    showRanking(valid && !sample ? scores : []);
+    if (!valid || scores[0].score < .80 || scores[0].score-scores[1].score < .40) {
       answer.value='?';
       status.textContent='Unclear. Clear the pad and draw one larger digit.';
       return;
     }
     answer.value=String(scores[0].digit);
-    status.textContent='Model prediction';
-  });
-  document.getElementById('clear-pad').addEventListener('click', () => {
+    status.textContent=sample ? 'Example prediction' : 'Model prediction';
+  }
+  read.addEventListener('click', () => predict());
+  const replay = document.getElementById('play-example');
+  const label = document.getElementById('example-label');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let example = false, animation = 0;
+  function reset() {
+    cancelAnimationFrame(animation);
+    animation = 0;
+    example = false;
+    label.hidden = true;
+    replay.disabled = false;
     if (pointer !== null && canvas.hasPointerCapture(pointer)) canvas.releasePointerCapture(pointer);
     pointer=null;
     pixels.fill(0);
+    showRanking([]);
+    paintGrid();
     ctx.clearRect(0,0,480,480);
     reader.classList.remove('has-ink');
     answer.value='–';
     status.textContent='Waiting for ink';
     read.disabled=true;
-  });
+  }
+  document.getElementById('clear-pad').addEventListener('click', reset);
+
+  // The sample uses the same stroke rasterizer and classifier as pointer input.
+  function play() {
+    if (pointer !== null) return;
+    reset();
+    example = true;
+    label.hidden = false;
+    reader.classList.add('has-ink');
+    status.textContent = 'Reading example…';
+    const path = [[6.7,6.4],[11,5.8],[17,5.8],[24.9,6.2],[21.7,10.5],
+      [18.7,15.2],[16,20.4],[13.6,26.3]];
+    last = path[0];
+    let start, segment = 0;
+    function trace(time) {
+      if (!example) return;
+      if (start === undefined) start = time;
+      const t = motion.matches ? 1 : Math.min(1,(time-start)/1350);
+      const progress = (path.length-1) * (1-Math.pow(1-t,1.55));
+      while (segment < Math.floor(progress)) stroke(path[++segment]);
+      if (t < 1) {
+        const a=path[segment], b=path[segment+1], f=progress-segment;
+        stroke([a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]);
+        animation=requestAnimationFrame(trace);
+        return;
+      }
+      animation=0;
+      predict(true);
+      read.disabled = false;
+    }
+    if (motion.matches) trace(0);
+    else animation=requestAnimationFrame(trace);
+  }
+  replay.addEventListener('click',play);
+  if (window.digitModel) document.addEventListener('DOMContentLoaded', () => {
+    if (pointer === null && !example && !pixels.some(Boolean)) play();
+  }, {once:true});
 })();

@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090a">
 <title>Ahmed Agiza — Machine Learning &amp; Data Analysis</title>
-<meta name="description" content="Machine learning projects and hands-on data experiments by Ahmed Agiza, based in Giza, Egypt."><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="identity.css?v=threshold-1"></head>
-<body class="home"><canvas class="data-backdrop" aria-hidden="true"></canvas><div class="margin-tools" aria-hidden="true"><div class="orbit-slot slot-0"><span class="orbit-mark" style="--delay:-0s"><img src="assets/tools/python.svg" width="38" height="38" alt=""><span>Python</span></span><span class="orbit-mark" style="--delay:-30s"><img src="assets/tools/claude.svg" width="38" height="38" alt=""><span>Claude</span></span><span class="orbit-mark" style="--delay:-20s"><img src="assets/tools/scikitlearn.svg" width="38" height="38" alt=""><span>scikit-learn</span></span><span class="orbit-mark" style="--delay:-10s"><img src="assets/tools/linux.svg" width="38" height="38" alt=""><span>Linux</span></span></div><div class="orbit-slot slot-1"><span class="orbit-mark" style="--delay:-3s"><img src="assets/tools/chatgpt.svg" width="38" height="38" alt=""><span>ChatGPT</span></span><span class="orbit-mark" style="--delay:-33s"><img src="assets/tools/powerbi.svg" width="38" height="38" alt=""><span>Power BI</span></span><span class="orbit-mark" style="--delay:-23s"><img src="assets/tools/streamlit.svg" width="38" height="38" alt=""><span>Streamlit</span></span><span class="orbit-mark" style="--delay:-13s"><img src="assets/tools/github.svg" width="38" height="38" alt=""><span>GitHub</span></span></div><div class="orbit-slot slot-2"><span class="orbit-mark" style="--delay:-6s"><img src="assets/tools/java.svg" width="38" height="38" alt=""><span>Java</span></span><span class="orbit-mark" style="--delay:-36s"><img src="assets/tools/numpy.svg" width="38" height="38" alt=""><span>NumPy</span></span><span class="orbit-mark" style="--delay:-26s"><img src="assets/tools/sql.svg" width="38" height="38" alt=""><span>SQL</span></span><span class="orbit-mark" style="--delay:-16s"><img src="assets/tools/microsoftexcel.svg" width="38" height="38" alt=""><span>Excel</span></span></div></div><div class="side-track" aria-hidden="true"><i></i></div><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
+<meta name="description" content="Machine learning projects and hands-on data experiments by Ahmed Agiza, based in Giza, Egypt."><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=trace-1"><link rel="stylesheet" href="identity.css?v=trace-1"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="gallery.css?v=trace-1"></head>
+<body class="home"><canvas class="data-backdrop" aria-hidden="true"></canvas><div class="side-track" aria-hidden="true"><i></i></div><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap nav-shell">
     <a class="signature" href="#intro" aria-label="Ahmed Agiza, introduction">
@@ -23,66 +23,230 @@
 </header>
 <script defer src="navigation.js?v=toolkit-1"></script>
 
-<main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> AI &amp; data analysis · Giza, Egypt</p>
-<h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I study computer science and build projects around questions I can test. If a machine starts behaving differently, how early could I spot it in the sensor data?</p><p class="hero-note">I use Python and SQL to explore the data, then build a model or dashboard to make the findings easier to follow. In Power BI, I looked at how income and life expectancy vary across countries.</p>
-<div class="actions"><a class="button" href="#reader">Try the digit reader</a><a class="textbtn" href="#work">Browse projects</a></div></div>
+<main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> Applied AI &amp; data analysis · Giza, Egypt</p>
+<h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I build <strong>AI models</strong> you can test and <strong>dashboards</strong> you can explore.</p>
+<p class="hero-note">I work with sensor data, images and business records. My focus is turning patterns in that data into predictions people can understand.</p>
+<div class="actions"><a class="button" href="#work">Explore projects</a><a class="textbtn" href="#reader">Try the digit reader</a></div>
+<figure class="forecast-peek" hidden aria-labelledby="peek-title">
+  <figcaption><span id="peek-title">Demand forecast</span><small>14 days · Simulated</small></figcaption>
+  <div class="trace-window">
+    <svg viewBox="0 0 440 100" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#358eff" stop-opacity=".48"/><stop offset="1" stop-color="#358eff" stop-opacity=".018"/></linearGradient><clipPath id="forecast-reveal"><rect id="forecast-mask" x="0" y="0" width="440" height="100"/></clipPath></defs>
+      <path d="M10 15H430 M10 50H430 M10 85H430" stroke="#a4d5ff26" stroke-dasharray="3 5"/>
+      <g clip-path="url(#forecast-reveal)">
+      <path id="forecast-area" fill="url(#wash)"/>
+      <path id="observed-line" fill="none" stroke="#62adff" stroke-width="2.8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+      <path id="predicted-line" fill="none" stroke="#f2f8ff" stroke-width="1.7" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>
+      </g>
+      <g id="trace-head" visibility="hidden"><circle r="14" fill="#368cff" opacity=".22"/><circle r="7" fill="#63baff" opacity=".55"/><circle r="3.6" fill="#effaff"/></g>
+      <g id="peek-guide"><path d="M0 1V99" stroke="#adcfff99"/><circle id="peek-actual" r="5" fill="#59a7ff" stroke="#0a1a31" stroke-width="2"/><circle id="peek-prediction" r="3.4" fill="white" stroke="#11223a"/></g>
+    </svg>
+    <input type="range" id="peek-day" aria-label="Explore daily demand" min="0" max="13" step="1" value="5">
+  </div>
+  <div class="trace-values"><span id="peek-date"></span><span>Actual <b id="actual-units"></b></span><span>Forecast <b id="model-units"></b></span></div>
+  <a href="#demo-forecast" id="peek-open">Compare with last week <span aria-hidden="true">↓</span></a>
+</figure></div>
 <section class="reader" id="reader" aria-labelledby="reader-title">
-<div class="reader-top"><p class="eyebrow">Handwriting recognition · MNIST</p><h2 id="reader-title">Write a digit. Test the model.</h2><p>Draw one digit from 0 to 9, then choose Read digit. You can use more than one stroke.</p></div>
-<div class="reader-grid"><div class="pad-frame"><canvas id="ink-pad" width="480" height="480" aria-label="Handwriting pad for one digit. Use your mouse, finger or pen.">Handwriting pad</canvas><span class="ink-invite" aria-hidden="true">Draw here</span></div><div class="readout"><p class="label">Prediction</p><output id="digit-answer" aria-live="polite">–</output><p id="digit-status">Waiting for ink</p></div></div>
-<div class="reader-foot"><button id="read-digit" type="button" disabled>Read digit</button><button id="clear-pad" type="button">Clear</button></div>
-<details class="model-details"><summary>How does it read my writing?</summary><p>Your strokes are centred and resized to a 14 × 14 grid. A neural network trained on MNIST scores the ten digits locally. An uncertain result asks you to redraw.</p></details><noscript>Enable JavaScript to read your drawing.</noscript></section></section>
-<section class="section wrap work-exhibit" id="work"><div class="work-rail"><div class="rail-inner"><p class="eyebrow">Case studies</p><h2>Selected <br>work<span>.</span></h2><nav class="work-index" aria-label="Jump to a project"><a href="#case-global-development">Income, health &amp; inflation</a>
-<a href="#case-predictive-maintenance">Predictive maintenance</a>
-<a href="#case-sales-analytics">Retail sales analytics</a>
-<a href="#case-web-attack-detection">Web attack detection</a></nav></div></div><div class="workgrid"><article class="showcase" id="case-global-development"><div class="project-reveal"><div class="project-card">
-    <div class="project-overview"><div class="caseart"><img src="assets/projects/life-expectancy.svg"  sizes="(max-width:600px) 96px, 180px" alt="Average life expectancy in the report: North America 76.7 years and Sub-Saharan Africa 50.5 years." loading="lazy" decoding="async" width="1600" height="900"></div>
-    <div class="casedata"><p class="eyebrow">Power BI · Global development</p><h3>Income, health &amp; inflation</h3><p>An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005.</p><ul class="chips"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul></div></div>
-    <p class="decision-note">I removed 28 aggregate rows so each country was compared with other countries on the same basis.</p><details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>How do income, life expectancy and inflation vary between countries and regions in the same period?</dd><dt>Approach</dt><dd>In Power Query, I removed 28 aggregate rows, standardised country names and mapped countries to regions. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.</dd><dt>Outcome</dt><dd>North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.</dd></dl>
-    <div class="story-links"><a class="quiet repo" href="https://lnkd.in/p/dZ7X9dF5">Watch the Power BI walkthrough</a><a href="projects/global-development/index.html">Project permalink</a></div></details>
-    </div></div></article>
-<article class="showcase" id="case-predictive-maintenance"><div class="project-reveal"><div class="project-card">
-    <div class="project-overview"><div class="caseart"><img src="assets/projects/predictive-maintenance-720.webp" srcset="assets/projects/predictive-maintenance-720.webp 720w, assets/projects/predictive-maintenance-1600.webp 1600w" sizes="(max-width:600px) 96px, 180px" alt="A vibration sensor with a red cable mounted beside an industrial spindle." loading="lazy" decoding="async" width="1600" height="900"></div>
-    <div class="casedata"><p class="eyebrow">Industrial machine learning</p><h3>Predictive maintenance</h3><p>A dashboard for reading machine conditions and spotting potential failures in sensor data.</p><ul class="chips"><li>Python</li><li>Streamlit</li><li>Machine learning</li></ul></div></div>
-    <details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>Can a maintenance team use a machine’s operating conditions to tell when it may need attention?</dd><dt>Approach</dt><dd>Our four-person team used the AI4I 2020 predictive maintenance dataset. We prepared the sensor readings, engineered features and trained models to identify failure risk.</dd><dt>Outcome</dt><dd>We built a Streamlit dashboard that connects a prediction with its explanation and a maintenance recommendation. The interface brings the model output into the same view as the operating conditions behind it.</dd></dl>
-    <div class="story-links"><a class="quiet repo" href="https://github.com/vhmedagiza/ML_predict_Machine_Failure">View repository</a><a href="projects/predictive-maintenance/index.html">Project permalink</a></div></details>
-    </div></div></article>
-<article class="showcase" id="case-sales-analytics"><div class="project-reveal"><div class="project-card">
-    <div class="project-overview"><div class="caseart"><img src="assets/projects/sales-analytics-720.webp" srcset="assets/projects/sales-analytics-720.webp 720w, assets/projects/sales-analytics-1600.webp 1600w" sizes="(max-width:600px) 96px, 180px" alt="A curling receipt, barcode-labelled boxes and a scanner at a retail checkout." loading="lazy" decoding="async" width="1600" height="900"></div>
-    <div class="casedata"><p class="eyebrow">Business intelligence</p><h3>Retail sales analytics</h3><p>A Power BI dashboard for exploring sales trends, customer distribution and quarterly performance.</p><ul class="chips"><li>Power BI</li><li>Power Query</li><li>Excel</li></ul></div></div>
-    <details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>How can a retail team compare quarterly performance and see which customers account for its sales?</dd><dt>Approach</dt><dd>The workflow starts with cleaning and modelling retail data in Power Query. Excel Pivot Tables summarise sales and customers before the results are presented in Power BI.</dd><dt>Outcome</dt><dd>The interactive report brings trends, top customers and customer distribution into a single dashboard. Quarterly views support comparisons across reporting periods.</dd></dl>
-    <div class="story-links"><a href="projects/sales-analytics/index.html">Project permalink</a></div></details>
-    </div></div></article>
-<article class="showcase" id="case-web-attack-detection"><div class="project-reveal"><div class="project-card">
-    <div class="project-overview"><div class="caseart"><img src="assets/projects/web-attack-detection-720.webp" srcset="assets/projects/web-attack-detection-720.webp 720w, assets/projects/web-attack-detection-1600.webp 1600w" sizes="(max-width:600px) 96px, 180px" alt="Red and black Ethernet cables connected to a rack-mounted network switch." loading="lazy" decoding="async" width="1600" height="900"></div>
-    <div class="casedata"><p class="eyebrow">Security analytics</p><h3>Web attack detection</h3><p>A comparison of how different models distinguish suspicious HTTP requests from ordinary traffic.</p><ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Feature engineering</li></ul></div></div>
-    <details class="case-story"><summary>Read case study</summary><dl><dt>Question</dt><dd>How much does the representation of an HTTP request change a model’s ability to recognise malicious traffic?</dd><dt>Approach</dt><dd>Using labelled requests from CSIC 2010, the project compared two ways to represent each request as features. Eight machine learning models were evaluated across those representations.</dd><dt>Outcome</dt><dd>The study gives a structured comparison of the detection pipelines, so the choice of features can be considered alongside the choice of model.</dd></dl>
-    <div class="story-links"><a href="projects/web-attack-detection/index.html">Project permalink</a></div></details>
-    </div></div></article></div></section>
+<div class="reader-top"><p class="eyebrow">Computer vision · MNIST</p><h2 id="reader-title">Can AI read your handwriting?</h2><p>Draw a digit from 0 to 9, then select Read digit to see the model’s top three guesses.</p></div>
+<div class="reader-grid"><div class="pad-frame"><canvas id="ink-pad" width="480" height="480" aria-label="Handwriting pad for one digit. Use your mouse, finger or pen.">Handwriting pad</canvas><span class="ink-invite" aria-hidden="true">Draw here</span><span id="example-label" hidden>Example · Draw to replace</span></div><div class="readout"><div class="matrix-box"><p class="label">Input · 14 × 14</p><canvas id="features" width="168" height="168" aria-label="Normalised input pixels"></canvas></div><p class="label">Prediction</p><output id="digit-answer" aria-live="polite">–</output><p id="digit-status">Waiting for ink</p></div></div>
+<div class="reader-foot"><button id="read-digit" type="button" disabled>Read digit</button><button id="clear-pad" type="button">Clear</button><button id="play-example" type="button">Replay example</button></div>
+<div id="ranking" hidden><p class="label">Top three model scores</p><ol></ol></div><details class="model-details"><summary>How does it read my writing?</summary><p>Your strokes are centred and resized to a 14 × 14 grid. A neural network trained on MNIST scores the ten digits locally. The bars show how the model ranks the digits. A high score can still be wrong.</p></details><noscript>Enable JavaScript to read your drawing.</noscript></section></section>
+<section class="section wrap collection" id="work" aria-labelledby="work-title">
+  <div class="album-head">
+    <div><p class="eyebrow">Case studies &nbsp; / &nbsp; 04 projects</p>
+    <h2 id="work-title">Selected <em>work</em><span>.</span></h2></div>
+    <button class="disc-control" hidden aria-controls="tracklist" aria-expanded="false">
+      <span>Open project index</span>
+      <span class="disc" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </div>
+  <nav id="tracklist" hidden aria-label="Project index"><a class="open-case" href="projects/predictive-maintenance/index.html" data-case="predictive-maintenance"><b>01</b> Predictive maintenance</a>
+<a class="open-case" href="projects/global-development/index.html" data-case="global-development"><b>02</b> Income, health &amp; inflation</a>
+<a class="open-case" href="projects/sales-analytics/index.html" data-case="sales-analytics"><b>03</b> Retail sales analytics</a>
+<a class="open-case" href="projects/web-attack-detection/index.html" data-case="web-attack-detection"><b>04</b> Web attack detection</a></nav>
+  <div class="gallery"><article class="record" id="case-predictive-maintenance">
+  <a class="open-case" data-case="predictive-maintenance" href="projects/predictive-maintenance/index.html" aria-label="Read case study — Predictive maintenance">
+    <div class="sleeve"><img src="assets/projects/predictive-maintenance-720.webp" srcset="assets/projects/predictive-maintenance-720.webp 720w, assets/projects/predictive-maintenance-1600.webp 1600w" sizes="(max-width:760px) 93vw, (max-width:1360px) 50vw, 650px" alt="A vibration sensor with a red cable mounted beside an industrial spindle." loading="lazy" decoding="async" width="1600" height="900"><span class="flag">Featured project</span></div>
+    <div class="liner">
+      <p class="genre"><b>01</b> Industrial machine learning</p>
+      <h3>Predictive maintenance</h3>
+      <p>Our team built a Streamlit dashboard that shows machine failure risk, explains the prediction and suggests a maintenance action.</p><ul class="chips"><li>Python</li><li>Streamlit</li><li>Machine learning</li></ul>
+      <span class="read-link">Read case study <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+  <template><article class="case-page">
+  <header><p class="genre"><b>01</b> Industrial machine learning</p>
+    <h2>Predictive maintenance</h2><p class="intro-result">Our team built a Streamlit dashboard that shows machine failure risk, explains the prediction and suggests a maintenance action.</p>
+    <ul class="chips"><li>Python</li><li>Streamlit</li><li>Machine learning</li></ul>
+  </header>
+  <figure><img src="assets/projects/predictive-maintenance-720.webp" srcset="assets/projects/predictive-maintenance-720.webp 720w, assets/projects/predictive-maintenance-1600.webp 1600w" sizes="(max-width:980px) 95vw, 940px" alt="A vibration sensor with a red cable mounted beside an industrial spindle." loading="eager" decoding="async" width="1600" height="900"><figcaption>AI-generated cover · AI4I 2020</figcaption></figure>
+  <div class="case-body">
+    <section><h3>Question</h3><p>Can a maintenance team use a machine’s operating conditions to tell when it may need attention?</p></section>
+    <section><h3>Approach</h3><p>Our four-person team used the AI4I 2020 predictive maintenance dataset. We prepared the sensor readings, engineered features and trained models to identify failure risk.</p></section>
+    <section><h3>Outcome</h3><p>We built a Streamlit dashboard that connects a prediction with its explanation and a maintenance recommendation. The interface brings the model output into the same view as the operating conditions behind it.</p></section>
+    <section><h3>What to look for</h3><p>A risk score is easier to interpret when the operator can check the sensor readings behind it. The project uses a simulated dataset, so factory performance still needs validation.</p></section>
+  </div>
+  <div class="references"><a class="quiet repo" href="https://github.com/vhmedagiza/ML_predict_Machine_Failure">View repository</a></div>
+</article>
+</template>
+</article>
+
+<article class="record" id="case-global-development">
+  <a class="open-case" data-case="global-development" href="projects/global-development/index.html" aria-label="Read case study — Income, health &amp; inflation">
+    <div class="sleeve"><div class="comparison">
+  <p>Life expectancy <small>Years · c. 2005</small></p>
+  <div>North America <b>76.7</b></div><i style="--years:76.7%"></i>
+  <div>Sub-Saharan Africa <b>50.5</b></div><i style="--years:50.5%"></i>
+  <div class="scale"><span>0</span><span>50</span><span>100</span></div>
+  <strong class="gap-result">26.2 years apart</strong>
+</div>
+</div>
+    <div class="liner">
+      <p class="genre"><b>02</b> Power BI · Global development</p>
+      <h3>Income, health &amp; inflation</h3>
+      <p>Compare income, life expectancy and inflation across 235 countries in seven regions around 2005.</p>
+      <span class="read-link">Read case study <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+  <template><article class="case-page">
+  <header><p class="genre"><b>02</b> Power BI · Global development</p>
+    <h2>Income, health &amp; inflation</h2><p class="intro-result">Compare income, life expectancy and inflation across 235 countries in seven regions around 2005.</p>
+    <ul class="chips"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+  </header>
+  <figure><div class="comparison">
+  <p>Life expectancy <small>Years · c. 2005</small></p>
+  <div>North America <b>76.7</b></div><i style="--years:76.7%"></i>
+  <div>Sub-Saharan Africa <b>50.5</b></div><i style="--years:50.5%"></i>
+  <div class="scale"><span>0</span><span>50</span><span>100</span></div>
+  <strong class="gap-result">26.2 years apart</strong>
+</div>
+<figcaption>Regional averages from the published Power BI analysis</figcaption></figure>
+  <div class="case-body">
+    <section><h3>Question</h3><p>How do income, life expectancy and inflation vary between countries and regions in the same period?</p></section>
+    <section><h3>Approach</h3><p>I standardised country names in Power Query and mapped each country to its region. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.</p><p class="decision-note">I removed 28 aggregate rows so each country was compared with other countries on the same basis.</p></section>
+    <section><h3>Outcome</h3><p>North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.</p></section>
+    <section><h3>What to look for</h3><p>Compare countries within a region before interpreting a regional average. The snapshot shows an association between income and life expectancy, but cannot establish cause.</p></section>
+  </div>
+  <div class="references"><a class="quiet repo" href="https://lnkd.in/p/dZ7X9dF5">Watch the Power BI walkthrough</a></div>
+</article>
+</template>
+</article>
+
+<article class="record" id="case-sales-analytics">
+  <a class="open-case" data-case="sales-analytics" href="projects/sales-analytics/index.html" aria-label="Read case study — Retail sales analytics">
+    <div class="sleeve"><div class="diagram retail-map">
+  <div class="diagram-name">Quarterly sales <small>Power BI</small></div>
+  <div class="periods"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div>
+  <svg viewBox="0 0 320 52" preserveAspectRatio="none" aria-hidden="true">
+   <path d="M40 0V9Q40 19 50 19H270Q280 19 280 9V0M120 0V19M200 0V19M160 19V35"/>
+   <circle cx="160" cy="38" r="4"/>
+  </svg>
+  <div class="customer-view"><i aria-hidden="true"></i>Customer breakdown</div>
+</div>
+</div>
+    <div class="liner">
+      <p class="genre"><b>03</b> Business intelligence</p>
+      <h3>Retail sales analytics</h3>
+      <p>One Power BI report connects quarterly sales trends with the customers behind them.</p>
+      <span class="read-link">Read case study <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+  <template><article class="case-page">
+  <header><p class="genre"><b>03</b> Business intelligence</p>
+    <h2>Retail sales analytics</h2><p class="intro-result">One Power BI report connects quarterly sales trends with the customers behind them.</p>
+    <ul class="chips"><li>Power BI</li><li>Power Query</li><li>Excel</li></ul>
+  </header>
+  <figure><div class="diagram retail-map">
+  <div class="diagram-name">Quarterly sales <small>Power BI</small></div>
+  <div class="periods"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div>
+  <svg viewBox="0 0 320 52" preserveAspectRatio="none" aria-hidden="true">
+   <path d="M40 0V9Q40 19 50 19H270Q280 19 280 9V0M120 0V19M200 0V19M160 19V35"/>
+   <circle cx="160" cy="38" r="4"/>
+  </svg>
+  <div class="customer-view"><i aria-hidden="true"></i>Customer breakdown</div>
+</div>
+<figcaption>Quarterly totals and customer distribution in the retail report</figcaption></figure>
+  <div class="case-body">
+    <section><h3>Question</h3><p>How can a retail team compare quarterly performance and see which customers account for its sales?</p></section>
+    <section><h3>Approach</h3><p>The workflow starts with cleaning and modelling retail data in Power Query. Excel Pivot Tables summarise sales and customers before the results are presented in Power BI.</p></section>
+    <section><h3>Outcome</h3><p>The interactive report brings trends, top customers and customer distribution into a single dashboard. Quarterly views support comparisons across reporting periods.</p></section>
+    <section><h3>What to look for</h3><p>A strong quarter can depend on just a few customers. Compare the quarterly trend with the customer breakdown before drawing conclusions about demand.</p></section>
+  </div>
+  <div class="references"></div>
+</article>
+</template>
+</article>
+
+<article class="record" id="case-web-attack-detection">
+  <a class="open-case" data-case="web-attack-detection" href="projects/web-attack-detection/index.html" aria-label="Read case study — Web attack detection">
+    <div class="sleeve"><div class="diagram model-map">
+  <div class="diagram-name">Model comparison <small>CSIC 2010</small></div>
+  <div class="model-row"><span>Features A</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="model-row"><span>Features B</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="model-key">2 feature sets <b>×</b> 8 models</div>
+</div>
+</div>
+    <div class="liner">
+      <p class="genre"><b>04</b> Security analytics</p>
+      <h3>Web attack detection</h3>
+      <p>Eight models were evaluated using two ways of representing the same HTTP requests.</p>
+      <span class="read-link">Read case study <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+  <template><article class="case-page">
+  <header><p class="genre"><b>04</b> Security analytics</p>
+    <h2>Web attack detection</h2><p class="intro-result">Eight models were evaluated using two ways of representing the same HTTP requests.</p>
+    <ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Feature engineering</li></ul>
+  </header>
+  <figure><div class="diagram model-map">
+  <div class="diagram-name">Model comparison <small>CSIC 2010</small></div>
+  <div class="model-row"><span>Features A</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="model-row"><span>Features B</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="model-key">2 feature sets <b>×</b> 8 models</div>
+</div>
+<figcaption>Each column represents one model tested with both feature sets.</figcaption></figure>
+  <div class="case-body">
+    <section><h3>Question</h3><p>How much does the representation of an HTTP request change a model’s ability to recognise malicious traffic?</p></section>
+    <section><h3>Approach</h3><p>Using labelled requests from CSIC 2010, the project compared two ways to represent each request as features. Eight machine learning models were evaluated across those representations.</p></section>
+    <section><h3>Outcome</h3><p>The study gives a structured comparison of the detection pipelines, so the choice of features can be considered alongside the choice of model.</p></section>
+    <section><h3>What to look for</h3><p>To judge the effect of the input features, compare the same model across both representations before comparing different models.</p></section>
+  </div>
+  <div class="references"></div>
+</article>
+</template>
+</article>
+</div>
+</section>
+<dialog class="viewer" aria-labelledby="current-title">
+  <div class="viewer-bar"><span class="position"></span><button type="button" class="dismiss">Close ×</button></div>
+  <div class="reading"></div>
+  <div class="viewer-footer"><button class="previous">← Previous</button><button class="next">Next project →</button></div>
+</dialog>
 <section class="section wrap demos" id="lab"><div class="sectionhead"><h2>Interactive demos<span>.</span></h2></div>
-<p class="sectionintro">Rank a search result, forecast demand, or see how a change in audience shifts an A/B test.</p>
+<p class="sectionintro">Try three experiments with sample data. Change one input and see how the results respond.</p>
 <div class="demo-list"><article class="demo-item">
     <button type="button" class="demo-cover" id="open-retrieval" aria-expanded="false" aria-controls="demo-retrieval">
     <span class="labart art-search" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="demo-copy"><span class="label">Search ranking</span><strong>Retrieval bench</strong><span class="demo-question">Which results rise when a title match carries more weight?</span>
     <span class="demo-action"><i aria-hidden="true"></i><span>Run demo</span></span></span></button>
     <div class="demo-panel" id="demo-retrieval" role="region" aria-labelledby="open-retrieval" hidden>
-    <h3>Retrieval bench</h3><section class="bench" data-lab="retrieval" aria-label="Interactive experiment"><div class="controls"><label for="query">Search the notes</label><input id="query" type="search" value="forecast demand" maxlength="240"><label for="boost">Title weighting</label><select id="boost"><option value="0">BM25 only</option><option value="1">Moderate title boost</option><option value="4">Strong title boost</option></select></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/retrieval.html">Method and rebuild notes</a></div>
+    <h3>Retrieval bench</h3><p class="demo-guide">Search 16 short notes. Give title matches more weight and compare the top three results. The benchmark scores six fixed searches.</p><section class="bench" data-lab="retrieval" aria-label="Interactive experiment"><div class="controls"><label for="query">Search the notes</label><input id="query" type="search" value="forecast demand" maxlength="240"><label for="boost">Title weighting</label><select id="boost"><option value="0">BM25 only</option><option value="1">Moderate title boost</option><option value="4">Strong title boost</option></select></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/retrieval.html">Method and rebuild notes</a></div>
     <noscript><a href="labs/retrieval.html">Open Retrieval bench</a></noscript></article>
 <article class="demo-item">
     <button type="button" class="demo-cover" id="open-forecast" aria-expanded="false" aria-controls="demo-forecast">
     <span class="labart art-demand" aria-hidden="true"></span><span class="demo-copy"><span class="label">Time series</span><strong>Demand forecaster</strong><span class="demo-question">Can a model predict daily demand better than last week’s sales?</span>
     <span class="demo-action"><i aria-hidden="true"></i><span>Run demo</span></span></span></button>
     <div class="demo-panel" id="demo-forecast" role="region" aria-labelledby="open-forecast" hidden>
-    <h3>Demand forecaster</h3><section class="bench" data-lab="forecast" aria-label="Interactive experiment"><div class="controls"><label for="fold">Backtest window</label><select id="fold"><option value="0">Days 169–182</option><option value="1">Days 183–196</option><option value="2">Days 197–210</option></select></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/forecast.html">Method and rebuild notes</a></div>
+    <h3>Demand forecaster</h3><p class="demo-guide">Pick a 14-day test window. Compare the model with repeating the previous week. Lower average error means a closer forecast.</p><section class="bench" data-lab="forecast" aria-label="Interactive experiment"><div class="controls"><label for="fold">Backtest window</label><select id="fold"><option value="0">Days 169–182</option><option value="1">Days 183–196</option><option value="2">Days 197–210</option></select></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/forecast.html">Method and rebuild notes</a></div>
     <noscript><a href="labs/forecast.html">Open Demand forecaster</a></noscript></article>
 <article class="demo-item">
     <button type="button" class="demo-cover" id="open-experiment" aria-expanded="false" aria-controls="demo-experiment">
     <span class="labart art-lens" aria-hidden="true"><i></i><i></i></span><span class="demo-copy"><span class="label">A/B testing</span><strong>Experiment lens</strong><span class="demo-question">How does the device mix change a conversion result?</span>
     <span class="demo-action"><i aria-hidden="true"></i><span>Run demo</span></span></span></button>
     <div class="demo-panel" id="demo-experiment" role="region" aria-labelledby="open-experiment" hidden>
-    <h3>Experiment lens</h3><section class="bench" data-lab="experiment" aria-label="Interactive experiment"><div class="controls"><table><thead><tr><th>Device</th><th>A · converted / total</th><th>B · converted / total</th></tr></thead><tbody><tr><th>Desktop</th><td>400 / 2,000</td><td>220 / 1,000</td></tr><tr><th>Mobile</th><td>50 / 1,000</td><td>210 / 3,500</td></tr></tbody></table><p>Observed aggregate conversion: A 15.00% · B 9.56%.</p><label for="share">Mobile share of the target audience · <output id="share-label" for="share">50%</output></label><input id="share" type="range" min="0" max="100" step="5" value="50"></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/experiment.html">Method and rebuild notes</a></div>
+    <h3>Experiment lens</h3><p class="demo-guide">Adjust the share of mobile visitors for both versions. The difference shows how many percentage points B gains or loses against A.</p><section class="bench" data-lab="experiment" aria-label="Interactive experiment"><div class="controls"><table><thead><tr><th>Device</th><th>A · converted / total</th><th>B · converted / total</th></tr></thead><tbody><tr><th>Desktop</th><td>400 / 2,000</td><td>220 / 1,000</td></tr><tr><th>Mobile</th><td>50 / 1,000</td><td>210 / 3,500</td></tr></tbody></table><p>Observed aggregate conversion: A 15.00% · B 9.56%.</p><label for="share">Mobile share of the target audience · <output id="share-label" for="share">50%</output></label><input id="share" type="range" min="0" max="100" step="5" value="50"></div><div class="result" aria-live="polite"><noscript>Enable JavaScript to run the interactive experiment.</noscript></div></section><a class="demo-notes" href="labs/experiment.html">Method and rebuild notes</a></div>
     <noscript><a href="labs/experiment.html">Open Experiment lens</a></noscript></article></div></section>
 <section class="section wrap about" id="about"><figure><img src="assets/profile.jpg" width="1254" height="1254" alt="Ahmed Agiza"><figcaption>Giza, Egypt</figcaption></figure><div><p class="eyebrow">About me</p><h2>What I work on<span>.</span></h2><p class="lede">I like explaining AI in Egyptian Arabic. If I get stuck halfway through an explanation, that’s usually the part I go back and study.</p><p>I train models with NumPy and scikit-learn and put them in Streamlit so someone else can try them. I share what I learn on <a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a> and <a href="https://www.instagram.com/ahmedagiza._/">Instagram</a>.</p>
-<a class="caselink" href="assets/Ahmed_Agiza_CV.pdf">Read my CV</a></div></section><section id="education" class="section wrap education" aria-labelledby="edu-title"><div><h2 id="edu-title">Education<span>.</span></h2><p class="edu-year">Expected graduation <strong>2029</strong></p></div>
+<a class="caselink cv-trigger" href="assets/Ahmed_Agiza_CV.pdf">Preview my CV ↗</a></div></section><section id="education" class="section wrap education" aria-labelledby="edu-title"><div><h2 id="edu-title">Education<span>.</span></h2><p class="edu-year">Expected graduation <strong>2029</strong></p></div>
 <div class="degree"><p class="eyebrow">Menoufia National University</p><h3>B.Sc. in Computer Science and Artificial Intelligence</h3><p>Faculty of Computers and Artificial Intelligence</p><p class="track"><strong>Specialisation</strong> Internet of Things (IoT) &amp; Big Data Analysis (Data Engineering)</p><a class="textbtn" href="#credentials">View training certificates</a></div></section>
 <section id="credentials" class="section credentials"><div class="wrap"><div class="sectionhead"><div><p class="eyebrow">Training</p><h2>Certificates<span>.</span></h2></div></div>
 <div class="cert-grid"><article class="certificate"><a class="cert-preview" href="assets/credentials/gci-world.pdf" aria-label="Open GCI World · April 2026 certificate PDF"><img loading="lazy" src="assets/credentials/gci-world.webp" alt="GCI World · April 2026 certificate from The University of Tokyo"></a><div class="cert-info"><p class="eyebrow">The University of Tokyo</p><h3>GCI World · April 2026</h3><p>Data science · Issued 31 August 2026</p><a href="assets/credentials/gci-world.pdf">View original PDF</a></div></article>
@@ -90,5 +254,12 @@
 <article class="certificate"><a class="cert-preview" href="assets/credentials/one-million-prompters.pdf" aria-label="Open 1 Million Prompters certificate PDF"><img loading="lazy" src="assets/credentials/one-million-prompters.webp" alt="1 Million Prompters certificate from Dubai Future Foundation"></a><div class="cert-info"><p class="eyebrow">Dubai Future Foundation</p><h3>1 Million Prompters</h3><p>Prompt engineering · Dubai Centre for Artificial Intelligence</p><a href="assets/credentials/one-million-prompters.pdf">View original PDF</a></div></article>
 <article class="certificate"><a class="cert-preview" href="assets/credentials/data-fundamentals.pdf" aria-label="Open Data Fundamentals certificate PDF"><img loading="lazy" src="assets/credentials/data-fundamentals.webp" alt="Data Fundamentals certificate from IBM SkillsBuild"></a><div class="cert-info"><p class="eyebrow">IBM SkillsBuild</p><h3>Data Fundamentals</h3><p>Completed 10 August 2026</p><a href="assets/credentials/data-fundamentals.pdf">View original PDF</a></div></article></div></div></section>
 </main>
-<footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
-<script defer src="mnist-model.js"></script><script defer src="handwriting.js"></script><script defer src="motion.js?v=ribbons-1"></script><script defer src="studio.js?v=studio-intro-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script></body></html>
+<footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a class="cv-trigger" href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
+<dialog id="cv-preview" aria-labelledby="cv-title">
+  <div class="cv-top"><img src="assets/profile.jpg" width="68" height="68" alt="">
+  <div><h2 id="cv-title">Ahmed Agiza</h2><p>Machine learning &amp; data analysis</p></div>
+  <form method="dialog"><button aria-label="Close CV">×</button></form></div>
+  <iframe title="Ahmed Agiza CV" id="cv-sheet"></iframe>
+  <div class="cv-links"><a target="_blank" rel="noopener" href="assets/Ahmed_Agiza_CV.pdf">Open PDF ↗</a><a download="Ahmed_Agiza_CV.pdf" href="assets/Ahmed_Agiza_CV.pdf">Download CV ↓</a></div>
+</dialog>
+<script defer src="mnist-model.js"></script><script defer src="handwriting.js?v=trace-1"></script><script defer src="motion.js?v=gallery-1"></script><script defer src="studio.js?v=stars-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script><script defer src="forecast-preview.js?v=trace-1"></script><script defer src="gallery.js"></script></body></html>

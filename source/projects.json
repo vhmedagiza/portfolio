@@ -1,27 +1,5 @@
 [
   {
-    "slug": "global-development",
-    "title": "Income, health & inflation",
-    "category": "Power BI · Global development",
-    "summary": "An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005.",
-    "question": "How do income, life expectancy and inflation vary between countries and regions in the same period?",
-    "approach": "In Power Query, I removed 28 aggregate rows, standardised country names and mapped countries to regions. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.",
-    "outcome": "North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.",
-    "tags": [
-      "Power BI",
-      "DAX",
-      "Power Query"
-    ],
-    "dataset": "Country indicators, circa 2005",
-    "cover": "assets/projects/life-expectancy.svg",
-    "art": "assets/projects/global-development-1600.webp",
-    "responsive": false,
-    "alt": "Average life expectancy in the report: North America 76.7 years and Sub-Saharan Africa 50.5 years.",
-    "caption": "Regional averages from the published Power BI analysis",
-    "post": "https://lnkd.in/p/dZ7X9dF5",
-    "decision": "I removed 28 aggregate rows so each country was compared with other countries on the same basis."
-  },
-  {
     "slug": "predictive-maintenance",
     "title": "Predictive maintenance",
     "category": "Industrial machine learning",
@@ -39,7 +17,33 @@
     "art": "assets/projects/predictive-maintenance-1600.webp",
     "alt": "A vibration sensor with a red cable mounted beside an industrial spindle.",
     "repo": "https://github.com/vhmedagiza/ML_predict_Machine_Failure",
-    "responsive": true
+    "responsive": true,
+    "highlight": "Our team built a Streamlit dashboard that shows machine failure risk, explains the prediction and suggests a maintenance action.",
+    "lesson": "A risk score is easier to interpret when the operator can check the sensor readings behind it. The project uses a simulated dataset, so factory performance still needs validation."
+  },
+  {
+    "slug": "global-development",
+    "title": "Income, health & inflation",
+    "category": "Power BI · Global development",
+    "summary": "An interactive Power BI report comparing 235 countries across seven regions, using a snapshot from around 2005.",
+    "question": "How do income, life expectancy and inflation vary between countries and regions in the same period?",
+    "approach": "I standardised country names in Power Query and mapped each country to its region. I kept missing values blank. In DAX, I used RANKX with ALLSELECTED so country rankings respond to the slicers. A drill-through view compares each country with its region and the world.",
+    "outcome": "North America averaged 76.7 years of life expectancy and Sub-Saharan Africa averaged 50.5. Across 224 countries with data for both measures, GDP per capita and life expectancy had a correlation of 0.60. These are cross-country associations from a single period.",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "Power Query"
+    ],
+    "dataset": "Country indicators, circa 2005",
+    "cover": "assets/projects/life-expectancy.svg",
+    "art": "assets/projects/global-development-1600.webp",
+    "responsive": false,
+    "alt": "Average life expectancy in the report: North America 76.7 years and Sub-Saharan Africa 50.5 years.",
+    "caption": "Regional averages from the published Power BI analysis",
+    "post": "https://lnkd.in/p/dZ7X9dF5",
+    "decision": "I removed 28 aggregate rows so each country was compared with other countries on the same basis.",
+    "highlight": "Compare income, life expectancy and inflation across 235 countries in seven regions around 2005.",
+    "lesson": "Compare countries within a region before interpreting a regional average. The snapshot shows an association between income and life expectancy, but cannot establish cause."
   },
   {
     "slug": "sales-analytics",
@@ -58,7 +62,9 @@
     "cover": "assets/projects/sales-analytics-720.webp",
     "art": "assets/projects/sales-analytics-1600.webp",
     "alt": "A curling receipt, barcode-labelled boxes and a scanner at a retail checkout.",
-    "responsive": true
+    "responsive": true,
+    "highlight": "One Power BI report connects quarterly sales trends with the customers behind them.",
+    "lesson": "A strong quarter can depend on just a few customers. Compare the quarterly trend with the customer breakdown before drawing conclusions about demand."
   },
   {
     "slug": "web-attack-detection",
@@ -77,6 +83,8 @@
     "cover": "assets/projects/web-attack-detection-720.webp",
     "art": "assets/projects/web-attack-detection-1600.webp",
     "alt": "Red and black Ethernet cables connected to a rack-mounted network switch.",
-    "responsive": true
+    "responsive": true,
+    "highlight": "Eight models were evaluated using two ways of representing the same HTTP requests.",
+    "lesson": "To judge the effect of the input features, compare the same model across both representations before comparing different models."
   }
 ]

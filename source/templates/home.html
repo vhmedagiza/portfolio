@@ -1,26 +1,69 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090a">
 <title>Ahmed Agiza — Machine Learning &amp; Data Analysis</title>
-<meta name="description" content="Machine learning projects and hands-on data experiments by Ahmed Agiza, based in Giza, Egypt."><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="identity.css?v=threshold-1"></head>
-<body class="home"><canvas class="data-backdrop" aria-hidden="true"></canvas><div class="margin-tools" aria-hidden="true"><div class="orbit-slot slot-0"><span class="orbit-mark" style="--delay:-0s"><img src="assets/tools/python.svg" width="38" height="38" alt=""><span>Python</span></span><span class="orbit-mark" style="--delay:-30s"><img src="assets/tools/claude.svg" width="38" height="38" alt=""><span>Claude</span></span><span class="orbit-mark" style="--delay:-20s"><img src="assets/tools/scikitlearn.svg" width="38" height="38" alt=""><span>scikit-learn</span></span><span class="orbit-mark" style="--delay:-10s"><img src="assets/tools/linux.svg" width="38" height="38" alt=""><span>Linux</span></span></div><div class="orbit-slot slot-1"><span class="orbit-mark" style="--delay:-3s"><img src="assets/tools/chatgpt.svg" width="38" height="38" alt=""><span>ChatGPT</span></span><span class="orbit-mark" style="--delay:-33s"><img src="assets/tools/powerbi.svg" width="38" height="38" alt=""><span>Power BI</span></span><span class="orbit-mark" style="--delay:-23s"><img src="assets/tools/streamlit.svg" width="38" height="38" alt=""><span>Streamlit</span></span><span class="orbit-mark" style="--delay:-13s"><img src="assets/tools/github.svg" width="38" height="38" alt=""><span>GitHub</span></span></div><div class="orbit-slot slot-2"><span class="orbit-mark" style="--delay:-6s"><img src="assets/tools/java.svg" width="38" height="38" alt=""><span>Java</span></span><span class="orbit-mark" style="--delay:-36s"><img src="assets/tools/numpy.svg" width="38" height="38" alt=""><span>NumPy</span></span><span class="orbit-mark" style="--delay:-26s"><img src="assets/tools/sql.svg" width="38" height="38" alt=""><span>SQL</span></span><span class="orbit-mark" style="--delay:-16s"><img src="assets/tools/microsoftexcel.svg" width="38" height="38" alt=""><span>Excel</span></span></div></div><div class="side-track" aria-hidden="true"><i></i></div><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
+<meta name="description" content="Machine learning projects and hands-on data experiments by Ahmed Agiza, based in Giza, Egypt."><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=trace-1"><link rel="stylesheet" href="identity.css?v=trace-1"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="gallery.css?v=trace-1"></head>
+<body class="home"><canvas class="data-backdrop" aria-hidden="true"></canvas><div class="side-track" aria-hidden="true"><i></i></div><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
 {{navigation}}
-<main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> AI &amp; data analysis · Giza, Egypt</p>
-<h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I study computer science and build projects around questions I can test. If a machine starts behaving differently, how early could I spot it in the sensor data?</p><p class="hero-note">I use Python and SQL to explore the data, then build a model or dashboard to make the findings easier to follow. In Power BI, I looked at how income and life expectancy vary across countries.</p>
-<div class="actions"><a class="button" href="#reader">Try the digit reader</a><a class="textbtn" href="#work">Browse projects</a></div></div>
+<main id="main"><section id="intro" class="hero wrap" aria-labelledby="name"><div class="intro"><p class="eyebrow"><span class="rule"></span> Applied AI &amp; data analysis · Giza, Egypt</p>
+<h1 id="name"><span class="name-first">Ahmed</span> <span class="name-last">Agiza<i>.</i></span></h1><p class="lead">I build <strong>AI models</strong> you can test and <strong>dashboards</strong> you can explore.</p>
+<p class="hero-note">I work with sensor data, images and business records. My focus is turning patterns in that data into predictions people can understand.</p>
+<div class="actions"><a class="button" href="#work">Explore projects</a><a class="textbtn" href="#reader">Try the digit reader</a></div>
+<figure class="forecast-peek" hidden aria-labelledby="peek-title">
+  <figcaption><span id="peek-title">Demand forecast</span><small>14 days · Simulated</small></figcaption>
+  <div class="trace-window">
+    <svg viewBox="0 0 440 100" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#358eff" stop-opacity=".48"/><stop offset="1" stop-color="#358eff" stop-opacity=".018"/></linearGradient><clipPath id="forecast-reveal"><rect id="forecast-mask" x="0" y="0" width="440" height="100"/></clipPath></defs>
+      <path d="M10 15H430 M10 50H430 M10 85H430" stroke="#a4d5ff26" stroke-dasharray="3 5"/>
+      <g clip-path="url(#forecast-reveal)">
+      <path id="forecast-area" fill="url(#wash)"/>
+      <path id="observed-line" fill="none" stroke="#62adff" stroke-width="2.8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+      <path id="predicted-line" fill="none" stroke="#f2f8ff" stroke-width="1.7" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>
+      </g>
+      <g id="trace-head" visibility="hidden"><circle r="14" fill="#368cff" opacity=".22"/><circle r="7" fill="#63baff" opacity=".55"/><circle r="3.6" fill="#effaff"/></g>
+      <g id="peek-guide"><path d="M0 1V99" stroke="#adcfff99"/><circle id="peek-actual" r="5" fill="#59a7ff" stroke="#0a1a31" stroke-width="2"/><circle id="peek-prediction" r="3.4" fill="white" stroke="#11223a"/></g>
+    </svg>
+    <input type="range" id="peek-day" aria-label="Explore daily demand" min="0" max="13" step="1" value="5">
+  </div>
+  <div class="trace-values"><span id="peek-date"></span><span>Actual <b id="actual-units"></b></span><span>Forecast <b id="model-units"></b></span></div>
+  <a href="#demo-forecast" id="peek-open">Compare with last week <span aria-hidden="true">↓</span></a>
+</figure></div>
 <section class="reader" id="reader" aria-labelledby="reader-title">
-<div class="reader-top"><p class="eyebrow">Handwriting recognition · MNIST</p><h2 id="reader-title">Write a digit. Test the model.</h2><p>Draw one digit from 0 to 9, then choose Read digit. You can use more than one stroke.</p></div>
-<div class="reader-grid"><div class="pad-frame"><canvas id="ink-pad" width="480" height="480" aria-label="Handwriting pad for one digit. Use your mouse, finger or pen.">Handwriting pad</canvas><span class="ink-invite" aria-hidden="true">Draw here</span></div><div class="readout"><p class="label">Prediction</p><output id="digit-answer" aria-live="polite">–</output><p id="digit-status">Waiting for ink</p></div></div>
-<div class="reader-foot"><button id="read-digit" type="button" disabled>Read digit</button><button id="clear-pad" type="button">Clear</button></div>
-<details class="model-details"><summary>How does it read my writing?</summary><p>Your strokes are centred and resized to a 14 × 14 grid. A neural network trained on MNIST scores the ten digits locally. An uncertain result asks you to redraw.</p></details><noscript>Enable JavaScript to read your drawing.</noscript></section></section>
-<section class="section wrap work-exhibit" id="work"><div class="work-rail"><div class="rail-inner"><p class="eyebrow">Case studies</p><h2>Selected <br>work<span>.</span></h2><nav class="work-index" aria-label="Jump to a project">{{choices}}</nav></div></div><div class="workgrid">{{cards}}</div></section>
+<div class="reader-top"><p class="eyebrow">Computer vision · MNIST</p><h2 id="reader-title">Can AI read your handwriting?</h2><p>Draw a digit from 0 to 9, then select Read digit to see the model’s top three guesses.</p></div>
+<div class="reader-grid"><div class="pad-frame"><canvas id="ink-pad" width="480" height="480" aria-label="Handwriting pad for one digit. Use your mouse, finger or pen.">Handwriting pad</canvas><span class="ink-invite" aria-hidden="true">Draw here</span><span id="example-label" hidden>Example · Draw to replace</span></div><div class="readout"><div class="matrix-box"><p class="label">Input · 14 × 14</p><canvas id="features" width="168" height="168" aria-label="Normalised input pixels"></canvas></div><p class="label">Prediction</p><output id="digit-answer" aria-live="polite">–</output><p id="digit-status">Waiting for ink</p></div></div>
+<div class="reader-foot"><button id="read-digit" type="button" disabled>Read digit</button><button id="clear-pad" type="button">Clear</button><button id="play-example" type="button">Replay example</button></div>
+<div id="ranking" hidden><p class="label">Top three model scores</p><ol></ol></div><details class="model-details"><summary>How does it read my writing?</summary><p>Your strokes are centred and resized to a 14 × 14 grid. A neural network trained on MNIST scores the ten digits locally. The bars show how the model ranks the digits. A high score can still be wrong.</p></details><noscript>Enable JavaScript to read your drawing.</noscript></section></section>
+<section class="section wrap collection" id="work" aria-labelledby="work-title">
+  <div class="album-head">
+    <div><p class="eyebrow">Case studies &nbsp; / &nbsp; {{count}} projects</p>
+    <h2 id="work-title">Selected <em>work</em><span>.</span></h2></div>
+    <button class="disc-control" hidden aria-controls="tracklist" aria-expanded="false">
+      <span>Open project index</span>
+      <span class="disc" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </div>
+  <nav id="tracklist" hidden aria-label="Project index">{{choices}}</nav>
+  <div class="gallery">{{cards}}</div>
+</section>
+<dialog class="viewer" aria-labelledby="current-title">
+  <div class="viewer-bar"><span class="position"></span><button type="button" class="dismiss">Close ×</button></div>
+  <div class="reading"></div>
+  <div class="viewer-footer"><button class="previous">← Previous</button><button class="next">Next project →</button></div>
+</dialog>
 <section class="section wrap demos" id="lab"><div class="sectionhead"><h2>Interactive demos<span>.</span></h2></div>
-<p class="sectionintro">Rank a search result, forecast demand, or see how a change in audience shifts an A/B test.</p>
+<p class="sectionintro">Try three experiments with sample data. Change one input and see how the results respond.</p>
 <div class="demo-list">{{demos}}</div></section>
 <section class="section wrap about" id="about"><figure><img src="assets/profile.jpg" width="1254" height="1254" alt="Ahmed Agiza"><figcaption>Giza, Egypt</figcaption></figure><div><p class="eyebrow">About me</p><h2>What I work on<span>.</span></h2><p class="lede">I like explaining AI in Egyptian Arabic. If I get stuck halfway through an explanation, that’s usually the part I go back and study.</p><p>I train models with NumPy and scikit-learn and put them in Streamlit so someone else can try them. I share what I learn on <a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a> and <a href="https://www.instagram.com/ahmedagiza._/">Instagram</a>.</p>
-<a class="caselink" href="assets/Ahmed_Agiza_CV.pdf">Read my CV</a></div></section><section id="education" class="section wrap education" aria-labelledby="edu-title"><div><h2 id="edu-title">Education<span>.</span></h2><p class="edu-year">Expected graduation <strong>2029</strong></p></div>
+<a class="caselink cv-trigger" href="assets/Ahmed_Agiza_CV.pdf">Preview my CV ↗</a></div></section><section id="education" class="section wrap education" aria-labelledby="edu-title"><div><h2 id="edu-title">Education<span>.</span></h2><p class="edu-year">Expected graduation <strong>2029</strong></p></div>
 <div class="degree"><p class="eyebrow">Menoufia National University</p><h3>B.Sc. in Computer Science and Artificial Intelligence</h3><p>Faculty of Computers and Artificial Intelligence</p><p class="track"><strong>Specialisation</strong> Internet of Things (IoT) &amp; Big Data Analysis (Data Engineering)</p><a class="textbtn" href="#credentials">View training certificates</a></div></section>
 <section id="credentials" class="section credentials"><div class="wrap"><div class="sectionhead"><div><p class="eyebrow">Training</p><h2>Certificates<span>.</span></h2></div></div>
 <div class="cert-grid">{{certificates}}</div></div></section>
 </main>
-<footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
-<script defer src="mnist-model.js"></script><script defer src="handwriting.js"></script><script defer src="motion.js?v=ribbons-1"></script><script defer src="studio.js?v=studio-intro-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script></body></html>
+<footer id="contact"><div class="wrap foot"><div><p class="eyebrow">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:vhmedagiza@gmail.com">vhmedagiza@gmail.com</a></div><div class="social"><a href="https://github.com/vhmedagiza">GitHub</a><a href="https://www.linkedin.com/in/vhmed-agiza/">LinkedIn</a><a href="https://www.tiktok.com/@ahmedagiza_">TikTok</a><a href="https://www.instagram.com/ahmedagiza._/">Instagram</a><a class="cv-trigger" href="assets/Ahmed_Agiza_CV.pdf">CV</a></div></div></footer>
+<dialog id="cv-preview" aria-labelledby="cv-title">
+  <div class="cv-top"><img src="assets/profile.jpg" width="68" height="68" alt="">
+  <div><h2 id="cv-title">Ahmed Agiza</h2><p>Machine learning &amp; data analysis</p></div>
+  <form method="dialog"><button aria-label="Close CV">×</button></form></div>
+  <iframe title="Ahmed Agiza CV" id="cv-sheet"></iframe>
+  <div class="cv-links"><a target="_blank" rel="noopener" href="assets/Ahmed_Agiza_CV.pdf">Open PDF ↗</a><a download="Ahmed_Agiza_CV.pdf" href="assets/Ahmed_Agiza_CV.pdf">Download CV ↓</a></div>
+</dialog>
+<script defer src="mnist-model.js"></script><script defer src="handwriting.js?v=trace-1"></script><script defer src="motion.js?v=gallery-1"></script><script defer src="studio.js?v=stars-1"></script><script defer src="labs/engine.js"></script><script defer src="labs/lab.js"></script><script defer src="forecast-preview.js?v=trace-1"></script><script defer src="gallery.js"></script></body></html>
