@@ -7,7 +7,6 @@
   --line: #35373b;
 }
 .home {background: radial-gradient(ellipse 53rem 38rem at 16% 16rem,#131f3455,transparent 78%), #0b0c0d}
-.home .site-head {background:#0d0e10f7}
 .home :is(#reader,.showcase) {scroll-margin-top:5.5rem}
 .hero h1 {font-size:clamp(3.1rem,5.6vw,5rem);letter-spacing:-.065em;line-height:1.05}
 .hero .lead {font-size:clamp(1.07rem,1.38vw,1.28rem);line-height:1.54;max-width:37ch;text-wrap:pretty}

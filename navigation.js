@@ -3,7 +3,7 @@
   if (!header) return;
   const menu = header.querySelector('.nav-toggle');
   const nav = header.querySelector('nav');
-  const compact = matchMedia('(max-width: 800px)');
+  const compact = matchMedia('(max-width: 960px)');
   const links = [...nav.querySelectorAll('a'), header.querySelector('.nav-contact')];
 
   const line = header.querySelector('.chapter-line');
@@ -11,15 +11,15 @@
   let selected;
   function positionLine() {
     if (!selected) return;
-    const folded = compact.matches && menu.getAttribute('aria-expanded') === 'false';
-    const target = folded && nav.contains(selected) ? menu : selected;
-    const link = target.getBoundingClientRect();
+    if (compact.matches || !nav.contains(selected)) {
+      line.classList.remove('located');
+      return;
+    }
+    const link = selected.getBoundingClientRect();
     const base = shell.getBoundingClientRect();
-    const inMenu = compact.matches && nav.contains(target);
-    const length = Math.min(34, link.width * .48);
-    const x = link.left - base.left + (inMenu ? 16 : (link.width - length) / 2);
-    const y = link.bottom - base.top - (inMenu ? 6 : 4);
-    line.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) scaleX(' + length + ')';
+    const x = link.left - base.left + link.width / 2 - 6;
+    const y = link.bottom - base.top - 3;
+    line.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
     line.classList.add('located');
   }
 
@@ -45,7 +45,7 @@
       menu.focus();
     }
   });
-  compact.addEventListener('change', () => setOpen(false));
+  compact.addEventListener('change', () => {setOpen(false);positionLine();});
   header.classList.add('menu-ready');
 
   function highlight(hash) {
@@ -99,4 +99,28 @@
     }, {threshold: .25});
     titles.forEach(title => observer.observe(title));
   }
+})();
+
+(() => {
+  const button=document.getElementById('copy-address');
+  if (!button || !navigator.clipboard?.writeText) return;
+  const address=document.querySelector('#contact .email');
+  const result=document.getElementById('copy-result');
+  let timer;
+  button.hidden=false;
+  button.addEventListener('click',async()=>{
+    clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(address.textContent.trim());
+      result.textContent='Email address copied';
+    } catch {
+      const range=document.createRange();
+      range.selectNodeContents(address);
+      const selection=window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      result.textContent='Email selected. Use Copy to save it.';
+    }
+    timer=setTimeout(()=>{result.textContent='';},3000);
+  });
 })();
